@@ -1,0 +1,75 @@
+import os
+from datetime import datetime, timezone
+from functools import wraps
+from flask import Flask, request, redirect, url_for, session, render_template_string, abort
+from werkzeug.security import check_password_hash
+from werkzeug.middleware.proxy_fix import ProxyFix
+
+app = Flask(__name__)
+app.secret_key = os.environ.get("SESSION_SECRET", "")
+app.wsgi_app = ProxyFix(app.wsgi_app, x_proto=1, x_host=1)
+app.config.update(SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SECURE=True,
+                  SESSION_COOKIE_SAMESITE="Lax", PERMANENT_SESSION_LIFETIME=1800)
+
+PAGE = """<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ULTIMA Data Central</title>
+<style>body{margin:0;background:#090d18;color:#edf2f7;font:15px system-ui}.wrap{max-width:1000px;margin:6vh auto;padding:24px}.card{background:#121d30;border:1px solid #2a3b55;border-radius:16px;padding:22px;margin:14px 0}h1{color:#e4c477}.muted{color:#9caac0}.tag{color:#65dce0}input,button{padding:12px;border-radius:9px;border:1px solid #52647e;background:#0b1524;color:white}button{background:#e4c477;color:#101827;font-weight:700}</style>
+<div class="wrap"><div class="tag">ULTIMA · PRIVATE CONTROL PLANE</div><h1>Data Central</h1>{{ body|safe }}</div></html>"""
+
+def configured():
+    return bool(os.environ.get("ADMIN_EMAIL") and os.environ.get("ADMIN_PASSWORD_HASH")
+                and len(app.secret_key) >= 32)
+
+def admin_required(fn):
+    @wraps(fn)
+    def inner(*args, **kwargs):
+        if not configured():
+            abort(503, "Adminzugang noch nicht konfiguriert.")
+        if session.get("admin_email") != os.environ["ADMIN_EMAIL"]:
+            return redirect(url_for("login"))
+        return fn(*args, **kwargs)
+    return inner
+
+@app.get("/health")
+def health():
+    return {"status":"ok","service":"ultima-data-central","admin_configured":configured()}, 200
+
+@app.get("/")
+def index():
+    if not configured():
+        body = '<div class="card"><h2>Einrichtung ausstehend</h2><p class="muted">Das Dashboard bleibt gesperrt, bis ADMIN_EMAIL, ADMIN_PASSWORD_HASH und SESSION_SECRET ausschließlich in den Render-Environment-Einstellungen gesetzt und geprüft wurden.</p><p>Es werden keine Nutzerdaten angezeigt oder übertragen.</p></div>'
+    else:
+        body = '<div class="card"><p>Geschützter Superadmin-Zugang</p><a href="/login">Anmelden</a></div>'
+    return render_template_string(PAGE, body=body)
+
+@app.route("/login", methods=["GET","POST"])
+def login():
+    if not configured():
+        abort(503, "Adminzugang noch nicht konfiguriert.")
+    if request.method == "POST":
+        email = request.form.get("email","").strip().lower()
+        password = request.form.get("password","")
+        if email == os.environ["ADMIN_EMAIL"].strip().lower() and check_password_hash(os.environ["ADMIN_PASSWORD_HASH"], password):
+            session.clear()
+            session["admin_email"] = email
+            session.permanent = True
+            return redirect(url_for("dashboard"))
+        abort(401)
+    body = '<div class="card"><form method="post"><label>E-Mail<br><input name="email" type="email" autocomplete="username" required></label><p><label>Passwort<br><input name="password" type="password" autocomplete="current-password" required></label></p><button>Anmelden</button></form></div>'
+    return render_template_string(PAGE, body=body)
+
+@app.get("/admin")
+@admin_required
+def dashboard():
+    body = """<div class="card"><h2>Superadmin · gaussa72</h2><p class="muted">Datenquellen werden erst nach Einrichtung dedizierter Read-only-Zugänge und geprüfter Datenadapter eingebunden.</p>
+    <ul><li>PostgreSQL-Instanzen: 4 im Render-Workspace inventarisiert</li><li>Nutzerprofile: noch nicht abgefragt</li><li>Kontostatus / Registrierungen: noch nicht abgefragt</li><li>Statistiken: noch nicht abgefragt</li></ul>
+    <p>Bestehende Datenbanken werden nicht verändert. Keine Passwörter, Tokens oder Zahlungsdaten werden angezeigt.</p><form method="post" action="/logout"><button>Abmelden</button></form></div>"""
+    return render_template_string(PAGE, body=body)
+
+@app.post("/logout")
+@admin_required
+def logout():
+    session.clear()
+    return redirect(url_for("index"))
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT","10000")))
