@@ -71,5 +71,46 @@ def logout():
     session.clear()
     return redirect(url_for("index"))
 
+
+# --- ULTIMA Master Cloud: protected service inventory dashboard ---
+import json
+from html import escape as html_escape
+from pathlib import Path
+
+@app.get("/cloud")
+@admin_required
+def cloud_dashboard():
+    inventory_path = Path(__file__).with_name("cloud_inventory.json")
+    try:
+        inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        inventory = {"generatedAt": "unavailable", "total": 0, "services": []}
+    services = inventory.get("services", [])
+    rows = []
+    for item in services:
+        rows.append(
+            "<tr>"
+            f"<td>{html_escape(str(item.get('name', '')))}</td>"
+            f"<td>{html_escape(str(item.get('type', '')))}</td>"
+            f"<td>{html_escape(str(item.get('workspace', '')))}</td>"
+            f"<td>{html_escape(str(item.get('plan', '')))}</td>"
+            f"<td>{html_escape(str(item.get('status', '')))}</td>"
+            f"<td>{html_escape(str(item.get('branch', '')))}</td>"
+            f"<td><a rel='noopener' target='_blank' href='{html_escape(str(item.get('url', '')), quote=True)}'>Website</a></td>"
+            f"<td><a rel='noopener' target='_blank' href='{html_escape(str(item.get('repository', '')), quote=True)}'>GitHub</a></td>"
+            "</tr>"
+        )
+    body = (
+        "<div class='card'><h2>Master Cloud · Service Control</h2>"
+        f"<p>{len(services)} inventarisierte Render-Dienste · Stand {html_escape(str(inventory.get('generatedAt', '')))}</p>"
+        "<p class='muted'>Übersicht aus drei verbundenen Render-Workspaces. Keine Zugangsdaten oder Umgebungsvariablen werden angezeigt.</p>"
+        "<input id='filter' placeholder='Webseiten, Projekte oder Workspace suchen' style='width:min(100%,520px)'>"
+        "<div style='overflow:auto;margin-top:18px'><table id='services' style='width:100%;border-collapse:collapse;min-width:900px'>"
+        "<thead><tr><th>Name</th><th>Typ</th><th>Workspace</th><th>Plan</th><th>Status</th><th>Branch</th><th>Live</th><th>Repository</th></tr></thead>"
+        f"<tbody>{''.join(rows)}</tbody></table></div></div>"
+        "<script>document.getElementById('filter').addEventListener('input',function(){const q=this.value.toLowerCase();document.querySelectorAll('#services tbody tr').forEach(r=>r.hidden=!r.innerText.toLowerCase().includes(q));});</script>"
+    )
+    return render_template_string(PAGE, body=body)
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=int(os.environ.get("PORT","10000")))
