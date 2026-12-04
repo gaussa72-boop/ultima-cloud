@@ -11,7 +11,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-data-central",
@@ -22,7 +23,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "codex-relay-project-site",
@@ -33,7 +35,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "aurealis-trading-site",
@@ -44,7 +47,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ate-rea-project-site",
@@ -55,7 +59,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "aurealis-network",
@@ -66,7 +71,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "astralis-game-engine",
@@ -77,7 +83,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "aurealis-omnia-alliance-ai",
@@ -88,7 +95,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "aurealis-infinity",
@@ -99,7 +107,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "no",
-      "branch": "aurealis-infinity/web-portal"
+      "branch": "aurealis-infinity/web-portal",
+      "centralIntegration": true
     },
     {
       "name": "the-lord-agent-network",
@@ -110,7 +119,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-sun-singularity",
@@ -121,7 +131,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "feature/ultima-sun-singularity"
+      "branch": "feature/ultima-sun-singularity",
+      "centralIntegration": true
     },
     {
       "name": "meta-wissenschaftsforum",
@@ -132,7 +143,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "zenmachanik-rea",
@@ -143,7 +155,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-os-workspace",
@@ -154,7 +167,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ate-rea-exchange",
@@ -165,7 +179,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-media-impact-hub",
@@ -176,7 +191,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "aurealis-omnia",
@@ -187,7 +203,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "aurealis-shopping-ai",
@@ -198,7 +215,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "aurelis-investment",
@@ -209,7 +227,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ionos-7-gauss-portal",
@@ -220,7 +239,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "quantum-mirror-dark-wonderland",
@@ -231,7 +251,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "neuroforge-2035",
@@ -242,7 +263,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "neuroforge-gaussa-2035",
@@ -253,7 +275,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "neuroforge-systems-2035",
@@ -264,7 +287,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "aurealis-cyber-shield",
@@ -275,7 +299,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "technologisierte-einheit",
@@ -286,7 +311,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ate-rea-characterverse",
@@ -297,7 +323,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "aurelis-creative-ai-studio",
@@ -308,7 +335,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-central-45ne",
@@ -319,7 +347,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-unify-45ne",
@@ -330,7 +359,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "lichtkrieger-dark-mirror-realms",
@@ -341,7 +371,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "lichtkrieger-cloud-gaming",
@@ -352,7 +383,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-membership-api",
@@ -363,7 +395,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "astralis-omega",
@@ -374,7 +407,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "novatube",
@@ -385,7 +419,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Ate-Rea-Vermächtnis",
@@ -396,7 +431,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "dropshift-store",
@@ -407,7 +443,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Quantum.AI.",
@@ -418,7 +455,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "KI-Game-Mod",
@@ -429,7 +467,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Note-KI",
@@ -440,7 +479,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "IPad-App.IONOS-7",
@@ -451,7 +491,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "galactic-ai-v3",
@@ -462,7 +503,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Quantum.Super-Intelligence",
@@ -473,7 +515,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "IONOS-8",
@@ -484,7 +527,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Quantum-KI-CAT.CHAT.",
@@ -495,7 +539,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "AI-Quantumlight",
@@ -506,7 +551,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Quantenformel",
@@ -517,7 +563,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Quantum_Singularity",
@@ -528,7 +575,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "IONOS-AI",
@@ -539,7 +587,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "rea-signature",
@@ -550,7 +599,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Quantum AI-One",
@@ -561,7 +611,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Quantum KI Ultra Pro V2",
@@ -572,7 +623,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Bullrun.Apparel",
@@ -583,7 +635,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": false
     },
     {
       "name": "Quantum.MIrror.Wonderland",
@@ -594,7 +647,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "IONOS-KI",
@@ -605,7 +659,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Ionos-7",
@@ -616,7 +671,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "UltraKI.AI",
@@ -627,7 +683,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultra-ki-v2",
@@ -638,7 +695,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "Quantum.KI.Ultra.Pro.V2",
@@ -649,7 +707,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "QuantumAI-Chat",
@@ -660,7 +719,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-merge-ki",
@@ -671,7 +731,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "willi-gauss-artist",
@@ -682,7 +743,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "aurealis-artist",
@@ -693,7 +755,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "lyrical-assassin-artist",
@@ -704,7 +767,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "trinity-trading",
@@ -715,7 +779,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "royal-palace",
@@ -726,7 +791,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": false
     },
     {
       "name": "business-real-estate-membership",
@@ -737,7 +803,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": false
     },
     {
       "name": "sneaker-store",
@@ -748,7 +815,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": false
     },
     {
       "name": "webshop-parfum",
@@ -759,7 +827,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": false
     },
     {
       "name": "aktiv-lyca",
@@ -770,7 +839,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": false
     },
     {
       "name": "ate-rea-chronik-site",
@@ -781,7 +851,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "astralis-app-center",
@@ -792,7 +863,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "sneaker-store",
@@ -803,7 +875,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": false
     },
     {
       "name": "aktiv-lyca-standalone",
@@ -814,7 +887,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": false
     },
     {
       "name": "drop-shipping-store",
@@ -825,7 +899,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "autokrypt-boerse",
@@ -836,7 +911,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ate-rea-library",
@@ -847,7 +923,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "lichtkrieger-hub",
@@ -858,7 +935,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "omega-aurealis",
@@ -869,7 +947,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "quantum-mirror-wonderland",
@@ -880,7 +959,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "galactic-ai-v3-app",
@@ -891,7 +971,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "quantum-singularity",
@@ -902,7 +983,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "quantum-ki-cat-chat",
@@ -913,7 +995,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ai-quantumlight",
@@ -924,7 +1007,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ionos-8-platform",
@@ -935,7 +1019,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultraki-ai-app",
@@ -946,7 +1031,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultra-ki-v2-app",
@@ -957,7 +1043,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "quantum-ki-ultra-pro-v2",
@@ -968,7 +1055,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "quantum-ai-app",
@@ -979,7 +1067,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "quantum-k-app",
@@ -990,7 +1079,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-central-bt56",
@@ -1001,7 +1091,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-central-5zeh",
@@ -1012,7 +1103,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ultima-central-r88g",
@@ -1023,7 +1115,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "novatube-studio-vli0",
@@ -1034,7 +1127,8 @@
       "plan": "starter",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     },
     {
       "name": "ionos-ki-v2-1oki",
@@ -1045,7 +1139,8 @@
       "plan": "free",
       "status": "not_suspended",
       "autoDeploy": "yes",
-      "branch": "main"
+      "branch": "main",
+      "centralIntegration": true
     }
   ]
 }
