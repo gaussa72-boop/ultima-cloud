@@ -85,7 +85,9 @@ def cloud_dashboard():
         inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         inventory = {"generatedAt": "unavailable", "total": 0, "services": []}
-    services = inventory.get("services", [])
+    all_services = inventory.get("services", [])
+    services = [item for item in all_services if item.get("centralIntegration", True)]
+    excluded_count = len(all_services) - len(services)
     rows = []
     for item in services:
         rows.append(
@@ -102,7 +104,7 @@ def cloud_dashboard():
         )
     body = (
         "<div class='card'><h2>Master Cloud · Service Control</h2>"
-        f"<p>{len(services)} inventarisierte Render-Dienste · Stand {html_escape(str(inventory.get('generatedAt', '')))}</p>"
+        f"<p>{len(services)} eingebundene Render-Dienste · {excluded_count} ausgeschlossene Projekt-Dienste · Stand {html_escape(str(inventory.get('generatedAt', '')))}</p>"
         "<p class='muted'>Übersicht aus drei verbundenen Render-Workspaces. Keine Zugangsdaten oder Umgebungsvariablen werden angezeigt.</p>"
         "<input id='filter' placeholder='Webseiten, Projekte oder Workspace suchen' style='width:min(100%,520px)'>"
         "<div style='overflow:auto;margin-top:18px'><table id='services' style='width:100%;border-collapse:collapse;min-width:900px'>"
