@@ -2,7 +2,12 @@
 
 Cross-platform local companion for macOS, Windows and Linux. Requires Python 3.9+ and only uses the Python standard library.
 
-## Install with auto-start\n- macOS Catalina+: `chmod +x install_macos.sh && ./install_macos.sh`\n- Windows PowerShell: `./install_windows.ps1`\n- Linux systemd user session: `chmod +x install_linux.sh && ./install_linux.sh`\n\n## Start
+## Install with auto-start
+- macOS Catalina+: `chmod +x install_macos.sh && ./install_macos.sh`
+- Windows PowerShell: `./install_windows.ps1`
+- Linux systemd user session: `chmod +x install_linux.sh && ./install_linux.sh`
+
+## Start
 ```bash
 python3 copilot_agent/agent.py --self-test
 python3 copilot_agent/agent.py
