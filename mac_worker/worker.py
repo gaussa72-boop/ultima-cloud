@@ -146,6 +146,12 @@ def self_test():
     with connect() as c: c.execute("SELECT 1")
     print("OK: SQLite initialisiert"); print("DB:",DB); print("Python:",os.sys.version.split()[0]); print("GitHub token:", "vorhanden" if token() else "noch nicht gesetzt"); print("Dashboard: 127.0.0.1 only")
 
+def scheduled_sync(interval_minutes):
+    while True:
+        time.sleep(max(5, int(interval_minutes)) * 60)
+        result = sync()
+        log("Geplanter Sync: " + json.dumps(result, ensure_ascii=False))
+
 if __name__=="__main__":
     ap=argparse.ArgumentParser(); ap.add_argument("--self-test",action="store_true"); ap.add_argument("--sync",action="store_true"); args=ap.parse_args()
     if args.self_test: self_test()
@@ -153,4 +159,8 @@ if __name__=="__main__":
     else:
         cfg=config(); host=cfg.get("dashboard_host","127.0.0.1")
         if host not in ("127.0.0.1","localhost"): raise SystemExit("Dashboard muss lokal bleiben.")
-        port=int(cfg.get("port",8765)); self_test(); log("Dashboard auf http://127.0.0.1:%s"%port); ThreadingHTTPServer((host,port),Handler).serve_forever()
+        port=int(cfg.get("port",8765)); self_test()
+        interval=int(cfg.get("sync_interval_minutes",60))
+        threading.Thread(target=scheduled_sync,args=(interval,),daemon=True).start()
+        log("Dashboard auf http://127.0.0.1:%s; geplanter Sync alle %s Minuten"%(port,interval))
+        ThreadingHTTPServer((host,port),Handler).serve_forever()
