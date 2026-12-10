@@ -30,7 +30,10 @@ def log(event):
  BASE.mkdir(parents=True,exist_ok=True)
  with open(LOG,"a",encoding="utf-8") as f: f.write(time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime())+" "+event.replace("\n"," ")[:300]+"\n")
 def run_action(action):
- if action=="system_version": return {"platform":platform.platform(),"python":platform.python_version(),"machine":platform.machine()}\n if action=="disk_usage":\n  usage=shutil.disk_usage(str(ROOT))\n  return {"total_bytes":usage.total,"used_bytes":usage.used,"free_bytes":usage.free}
+ if action=="system_version": return {"platform":platform.platform(),"python":platform.python_version(),"machine":platform.machine()}
+ if action=="disk_usage":
+  usage=shutil.disk_usage(str(ROOT))
+  return {"total_bytes":usage.total,"used_bytes":usage.used,"free_bytes":usage.free}
  cmd=ACTIONS.get(action)
  if not cmd: raise ValueError("Aktion nicht freigegeben.")
  try:
