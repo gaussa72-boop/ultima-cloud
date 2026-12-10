@@ -57,3 +57,10 @@ A Catalina-compatible local worker is provided in `mac_worker/`:
 - LaunchAgent installer for per-user startup
 
 The worker indexes only repositories explicitly listed in its local config. It stores repository, branch, commit and safe file-tree metadata; it does not download file contents, secrets, environment variables, customer data, payment data or private messages. See `mac_worker/README.md` before installation.
+
+
+## AUREALIS Copilot local companion
+
+A cross-platform local companion is provided in `copilot_agent/` for macOS, Windows and Linux (Python 3.9+). It binds only to `127.0.0.1:8766`, uses a local pairing token, and exposes a fixed allowlist of read-only diagnostics. It does not accept arbitrary shell text, run installers, send emails, delete files or access remote accounts. Pairing and setup instructions are in `copilot_agent/README.md`.
+
+The Copilot web console is served from ULTIMA Agent Intelligence at `https://ultima-agent-intelligence.onrender.com/copilot.html`. The console currently provides local-device pairing, safe diagnostics, an editable email draft template and Google search handoff. Full AI generation, file operations, browser automation, email provider connections and app installation remain future permission-scoped adapters; the current UI does not claim those features are connected.
