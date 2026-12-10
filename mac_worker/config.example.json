@@ -1,0 +1,9 @@
+{
+  "repositories": [
+    "gaussa72-boop/ultima-cloud"
+  ],
+  "max_commits": 30,
+  "max_files": 5000,
+  "port": 8765,
+  "dashboard_host": "127.0.0.1"
+}
