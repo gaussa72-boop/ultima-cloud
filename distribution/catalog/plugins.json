@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "catalog": "AUREALIS Plugins",
+  "release_policy": "released-only",
+  "plugins": [
+    {
+      "id": "aurealis-copilot",
+      "name": "AUREALIS Copilot",
+      "status": "planned",
+      "version": null,
+      "description": "Assistenz- und Workflow-Funktionen mit expliziter Aktionsfreigabe.",
+      "capabilities": [
+        "chat-assistance",
+        "workflow-planning"
+      ],
+      "permissions": [
+        "user-approved-actions"
+      ],
+      "platforms": [
+        "web",
+        "macos",
+        "windows",
+        "linux",
+        "ios",
+        "android"
+      ],
+      "integration_targets": [
+        "quantum-ki-ultra-pro-v2",
+        "ultima",
+        "eligible-webapps"
+      ],
+      "artifact": null
+    },
+    {
+      "id": "ultima-project-matrix",
+      "name": "ULTIMA Project Matrix",
+      "status": "planned",
+      "version": null,
+      "description": "Projektübersicht, Status- und Update-Matrix.",
+      "capabilities": [
+        "project-read",
+        "status-reporting"
+      ],
+      "permissions": [
+        "connected-project-read"
+      ],
+      "platforms": [
+        "web",
+        "macos",
+        "windows",
+        "linux",
+        "ios",
+        "android"
+      ],
+      "integration_targets": [
+        "quantum-ki-ultra-pro-v2",
+        "ultima",
+        "eligible-webapps"
+      ],
+      "artifact": null
+    },
+    {
+      "id": "quantumshield-security",
+      "name": "QuantumShield Security",
+      "status": "planned",
+      "version": null,
+      "description": "Sicherheitsstatus, Audit und sichere Berechtigungsabläufe.",
+      "capabilities": [
+        "security-audit",
+        "permission-review"
+      ],
+      "permissions": [
+        "read-security-metadata"
+      ],
+      "platforms": [
+        "web",
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "integration_targets": [
+        "quantum-ki-ultra-pro-v2",
+        "ultima",
+        "eligible-webapps"
+      ],
+      "artifact": null
+    }
+  ]
+}
