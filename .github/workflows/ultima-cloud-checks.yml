@@ -1,0 +1,28 @@
+name: ULTIMA Data Central checks
+on:
+  push:
+    paths:
+      - "app.py"
+      - "cybershield_waf.py"
+      - "mac_worker/**"
+      - "copilot_agent/**"
+      - ".github/workflows/ultima-cloud-checks.yml"
+  pull_request:
+    paths:
+      - "app.py"
+      - "cybershield_waf.py"
+      - "mac_worker/**"
+      - "copilot_agent/**"
+      - ".github/workflows/ultima-cloud-checks.yml"
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile all local services
+        run: python -m py_compile app.py cybershield_waf.py mac_worker/worker.py copilot_agent/agent.py
+      - name: Copilot companion self-test
+        run: python copilot_agent/agent.py --self-test
