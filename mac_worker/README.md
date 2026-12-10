@@ -6,7 +6,7 @@ Local-first companion for the existing ULTIMA Data Central repository. Python 3.
 - Private dashboard bound exclusively to 127.0.0.1:8765.
 - Local SQLite inventory of explicitly approved GitHub repositories, branches, recent commits, and file-tree metadata.
 - GitHub token retrieved from macOS Keychain (service: ultima-github-token).
-- Manual sync button and JSON status endpoint.
+- Manual sync button, hourly scheduled sync (configurable), and JSON status endpoint.
 - Sync run history and local logs.
 - Per-user LaunchAgent startup.
 
