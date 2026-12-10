@@ -1,0 +1,29 @@
+name: Deploy AUREALIS OS
+on:
+  push:
+    branches: [main]
+    paths:
+      - "aurealis-os/**"
+      - ".github/workflows/aurealis-os-pages.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: "aurealis-os-pages"
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "aurealis-os"
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
