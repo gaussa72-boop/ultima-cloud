@@ -1,0 +1,50 @@
+name: Apply ULTIMA central database migrations
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_target:
+        description: "Type ultima-central-platform-db to confirm the target"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ultima-central-db-migrations
+  cancel-in-progress: false
+
+jobs:
+  migrate:
+    if: ${{ inputs.confirm_target == 'ultima-central-platform-db' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the single ULTIMA repository
+        uses: actions/checkout@v4
+
+      - name: Validate migration files
+        run: |
+          test -s migrations/002_knowledge_archive.sql
+          echo "Migration file found."
+
+      - name: Apply additive migration
+        env:
+          DATABASE_URL: ${{ secrets.ULTIMA_DATABASE_URL }}
+        run: |
+          test -n "$DATABASE_URL" || { echo "Missing GitHub Actions secret ULTIMA_DATABASE_URL"; exit 1; }
+          psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -X -f migrations/002_knowledge_archive.sql
+
+      - name: Verify created tables
+        env:
+          DATABASE_URL: ${{ secrets.ULTIMA_DATABASE_URL }}
+        run: |
+          psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -X -c "
+          SELECT table_name
+          FROM information_schema.tables
+          WHERE table_schema = 'public'
+            AND table_name IN (
+              'site_registry','content_items','content_sources',
+              'content_jobs','content_audit_events','story_schedules'
+            )
+          ORDER BY table_name;"
