@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """ULTIMA local-first GitHub metadata worker; Python 3.9+, stdlib only."""
-import argparse, datetime, json, os, sqlite3, subprocess, threading, urllib.error, urllib.parse, urllib.request
+import argparse, datetime, json, os, sqlite3, subprocess, threading, time, urllib.error, urllib.parse, urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
