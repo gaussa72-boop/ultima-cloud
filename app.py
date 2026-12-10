@@ -55,7 +55,8 @@ def login():
             session["admin_email"] = email
             session.permanent = True
             return redirect(url_for("dashboard"))
-        abort(401)
+        body = '<div class="card"><p class="muted">E-Mail oder Passwort stimmt nicht. Bitte prüfe die in Render gesetzte ADMIN_EMAIL und den dazugehörigen ADMIN_PASSWORD_HASH.</p><form method="post"><label>E-Mail<br><input name="email" type="email" autocomplete="username" required></label><p><label>Passwort<br><input name="password" type="password" autocomplete="current-password" required></label></p><button>Anmelden</button></form></div>'
+        return render_template_string(PAGE, body=body), 401
     body = '<div class="card"><form method="post"><label>E-Mail<br><input name="email" type="email" autocomplete="username" required></label><p><label>Passwort<br><input name="password" type="password" autocomplete="current-password" required></label></p><button>Anmelden</button></form></div>'
     return render_template_string(PAGE, body=body)
 
