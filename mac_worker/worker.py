@@ -11,6 +11,7 @@ CONFIG = BASE / "config.json"
 SERVICE = "ultima-github-token"
 LOCK = threading.Lock()
 SKIP = (".env", "secret", "credential", "password", "token", "private_key", "id_rsa", "id_ed25519", ".pem", ".p12", "wallet")
+DEFAULT_CONFIG = {"repositories":["gaussa72-boop/ultima-cloud"],"max_commits":30,"sync_interval_minutes":60,"max_files":5000,"port":8765,"dashboard_host":"127.0.0.1"}
 
 def stamp():
     return datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
@@ -23,8 +24,35 @@ def log(msg):
 def config():
     BASE.mkdir(parents=True, exist_ok=True)
     if not CONFIG.exists():
-        CONFIG.write_text(json.dumps({"repositories":["gaussa72-boop/ultima-cloud"],"max_commits":30,"max_files":5000,"port":8765}, indent=2), encoding="utf-8")
-    return json.loads(CONFIG.read_text(encoding="utf-8"))
+        CONFIG.write_text(json.dumps(DEFAULT_CONFIG, indent=2) + "\n", encoding="utf-8")
+        os.chmod(CONFIG, 0o600)
+        log("Standardkonfiguration neu erstellt.")
+    try:
+        data = json.loads(CONFIG.read_text(encoding="utf-8"))
+        if not isinstance(data, dict):
+            raise ValueError("Die oberste JSON-Ebene muss ein Objekt sein.")
+        merged = dict(DEFAULT_CONFIG)
+        merged.update(data)
+        if not isinstance(merged.get("repositories"), list):
+            raise ValueError("'repositories' muss eine Liste sein.")
+        if merged.get("dashboard_host") not in ("127.0.0.1", "localhost"):
+            raise ValueError("Dashboard darf nur an localhost gebunden sein.")
+        merged["port"] = int(merged["port"])
+        merged["sync_interval_minutes"] = max(5, int(merged["sync_interval_minutes"]))
+        merged["max_commits"] = max(1, min(100, int(merged["max_commits"])))
+        merged["max_files"] = max(1, min(20000, int(merged["max_files"])))
+        return merged
+    except Exception as exc:
+        backup = CONFIG.with_name("config.json.invalid-" + datetime.datetime.now().strftime("%Y%m%d-%H%M%S"))
+        try:
+            CONFIG.replace(backup)
+            log("Ungültige config.json gesichert unter %s (%s)" % (backup.name, exc))
+        except OSError as backup_exc:
+            raise RuntimeError("config.json ungültig (%s); Sicherung fehlgeschlagen (%s)" % (exc, backup_exc))
+        CONFIG.write_text(json.dumps(DEFAULT_CONFIG, indent=2) + "\n", encoding="utf-8")
+        os.chmod(CONFIG, 0o600)
+        log("Sichere Standardkonfiguration erstellt; bitte Konfiguration prüfen.")
+        return dict(DEFAULT_CONFIG)
 
 def token():
     try:
@@ -143,8 +171,9 @@ class Handler(BaseHTTPRequestHandler):
 
 def self_test():
     BASE.mkdir(parents=True,exist_ok=True); LOGS.mkdir(parents=True,exist_ok=True)
+    cfg=config()
     with connect() as c: c.execute("SELECT 1")
-    print("OK: SQLite initialisiert"); print("DB:",DB); print("Python:",os.sys.version.split()[0]); print("GitHub token:", "vorhanden" if token() else "noch nicht gesetzt"); print("Dashboard: 127.0.0.1 only")
+    print("OK: SQLite initialisiert"); print("DB:",DB); print("Python:",os.sys.version.split()[0]); print("GitHub token:", "vorhanden" if token() else "noch nicht gesetzt"); print("Dashboard:",cfg["dashboard_host"]+":"+str(cfg["port"]))
 
 def scheduled_sync(interval_minutes):
     while True:
