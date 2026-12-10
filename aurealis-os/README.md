@@ -34,3 +34,16 @@ No language model is connected yet. KI-Zentrale currently saves prompts as local
 The tested Mac has Catalina 10.15.8, Intel i7-3615QM, 8 GB RAM, and GT 650M 512 MB. Start CPU-only with a small quantized model after verifying a Catalina-compatible runtime. Do not expect large models or GPU inference.
 
 See [SYSTEM_DESIGN.md](SYSTEM_DESIGN.md), [LOCAL_AI_PLAN.md](LOCAL_AI_PLAN.md), and [DEVICE_SUPPORT.md](DEVICE_SUPPORT.md).
+
+
+## Desktop launcher behavior
+- macOS: run ./install-macos.command. It starts the local server on 127.0.0.1:8766 and opens a separate Chrome app window when Google Chrome is installed; otherwise it opens the default browser. Close that app window to return to the normal macOS desktop.
+- Windows: run install-windows.ps1. It opens an Edge app window when Edge is available.
+- Linux: run install-linux.sh. It uses Chromium app mode when available.
+- These are launch scripts around a local web app, not signed native installers. The local HTTP server currently stays in the background after closing the app window. A packaged native launcher with full start/stop lifecycle is still a later milestone.
+
+## Galactic Matrix workspace
+The interface now includes a cosmic starfield / singularity visual theme, grouped program navigation, desktop-style module tabs, a contextual chat panel, and an ULTIMA Update Matrix planning view. The chat panel currently stores messages locally; it is not connected to a live AI model. The Update Matrix view is a planning shell and does not fetch or install updates yet.
+
+## Render integrations
+Render inventory currently shows three distinct workspaces and 94 services in total. The service-to-repository mapping and design approval status must be audited before changing individual websites. Brand-specific/excluded storefronts remain isolated.
