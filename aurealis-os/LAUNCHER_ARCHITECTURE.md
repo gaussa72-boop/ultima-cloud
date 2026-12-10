@@ -27,7 +27,7 @@ Each app can have a contextual chat window with its own assistant identity and p
 
 ## Render inventory discovered
 Render connections currently expose three distinct workspaces:
-- Workspace One (tea-d6cb21bnv86c73cvpel0), with approximately 59 listed services.
+- Workspace One (tea-d6cb21bnv86c73cvpel0), with 62 listed services.
 - Adriano's workspace (tea-dbnooqrl550s73fpt610), with 10 listed services.
 - Adriano's workspace (tea-dbrofpkipgvc739nfeeg), with 25 listed services.
 
