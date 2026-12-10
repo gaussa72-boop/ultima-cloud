@@ -13,7 +13,7 @@ app.config.update(SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SECURE=True,
 
 PAGE = """<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ULTIMA Data Central</title>
 <style>body{margin:0;background:#090d18;color:#edf2f7;font:15px system-ui}.wrap{max-width:1000px;margin:6vh auto;padding:24px}.card{background:#121d30;border:1px solid #2a3b55;border-radius:16px;padding:22px;margin:14px 0}h1{color:#e4c477}.muted{color:#9caac0}.tag{color:#65dce0}input,button{padding:12px;border-radius:9px;border:1px solid #52647e;background:#0b1524;color:white}button{background:#e4c477;color:#101827;font-weight:700}</style>
-<div class="wrap"><div class="tag">ULTIMA · PRIVATE CONTROL PLANE</div><h1>Data Central</h1>{{ body|safe }}</div></html>"""
+<div class="wrap"><div class="tag">ULTIMA · PRIVATE CONTROL PLANE</div><h1>Data Central</h1>{{ body|safe }}</div><script src="https://ultima-agent-intelligence.onrender.com/ultima-site-shell.js" defer></script></html>"""
 
 def configured():
     return bool(os.environ.get("ADMIN_EMAIL") and os.environ.get("ADMIN_PASSWORD_HASH")
