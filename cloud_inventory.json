@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04",
-  "total": 95,
+  "generatedAt": "2026-12-10",
+  "total": 96,
   "services": [
     {
       "name": "mission-archiv",
@@ -1141,6 +1141,20 @@
       "autoDeploy": "yes",
       "branch": "main",
       "centralIntegration": true
+    },
+    {
+      "name": "ursonnensingularitaet",
+      "type": "static_site",
+      "repository": "https://github.com/gaussa72-boop/Unify-App/tree/feature/ultima-sun-singularity/ursonnensingularitaet",
+      "url": "https://ursonnensingularitaet.onrender.com",
+      "workspace": "Workspace One",
+      "plan": "starter",
+      "status": "not_suspended",
+      "autoDeploy": "yes",
+      "branch": "feature/ultima-sun-singularity",
+      "centralIntegration": false,
+      "centralDirectory": true,
+      "integrationStatus": "registered_only_pending_identity_database_and_audit"
     }
   ]
 }
