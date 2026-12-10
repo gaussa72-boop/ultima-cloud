@@ -13,7 +13,7 @@ LOCK = threading.Lock()
 SKIP = (".env", "secret", "credential", "password", "token", "private_key", "id_rsa", "id_ed25519", ".pem", ".p12", "wallet")
 
 def stamp():
-    return datetime.datetime.utcnow().replace(microsecond=0).isoformat() + "Z"
+    return datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
 def log(msg):
     LOGS.mkdir(parents=True, exist_ok=True)
