@@ -1,35 +1,36 @@
 # AUREALIS OS — ULTIMA Intelligence
 
-First local-first, responsive PWA shell for the AUREALIS OS project.
+AUREALIS OS is a cross-device, local-first computing environment, initially delivered as a responsive web app/PWA. It is not a replacement kernel.
 
-## Current prototype capabilities
-- Responsive navigation for desktop, tablet and phone.
-- Installable PWA manifest and app-shell service worker.
-- Offline cache for the shell after first successful load.
-- Browser-local notes and user-added app shortcuts.
-- Export and delete local notes.
-- Device/network status indicators.
-- Developer, Metaverse, Assistant, Apps and Offline sections.
-
-## Important boundaries
-This is a web-based operating environment, not a replacement kernel or a full operating system. The assistant screen is a local notes UI, not yet a language model. The Metaverse area is a workspace placeholder, not a 3D engine. External apps open as links; no system shell access is exposed to the browser. Cloud AI, live web search, payments, email and cross-device sync need connectivity.
+## Current foundation
+- Responsive desktop/tablet/mobile module navigation.
+- Overview, KI-Zentrale, Workspace, Developer Lab, Metaverse Studio, App Center, local memory, Offline Center and System modules.
+- Browser device and online/offline indicators.
+- Local notes with export and deletion.
+- Local user-managed HTTPS program registry.
+- Service worker caches the app shell after the first successful load.
+- macOS local launcher verifies the loopback server before opening the app.
 
 ## Run on macOS Catalina
-From this directory:
 ```bash
+cd ~/ultima-cloud
+git pull
+cd aurealis-os
 chmod +x install-macos.command
 ./install-macos.command
 ```
-The launcher serves the PWA locally at http://127.0.0.1:8766. Keep the local server running while using it.
+Local URL: http://127.0.0.1:8766
 
-## Other devices
-Host this folder over HTTPS to install as a PWA on supported desktop browsers and Android. On iPhone/iPad, open the HTTPS site in Safari and use Share → Add to Home Screen. Localhost is only for the Mac itself; use HTTPS hosting for other devices.
+## Install on mobile
+After the folder is hosted over HTTPS:
+- Android: open in a supported browser and choose Install app / Add to Home Screen.
+- iPhone/iPad: open in Safari and choose Share → Add to Home Screen.
+The local Mac URL is not accessible to other devices.
 
-## Next engineering phases
-1. Add a verified device capability profile and native installers per OS.
-2. Add a local model runtime selected after CPU/RAM/GPU/disk diagnosis.
-3. Add a permissioned local bridge for approved developer tools; never expose an unauthenticated shell to the web.
-4. Add encrypted local storage and explicit backup/export.
-5. Connect user-owned projects through a reviewed app registry and authenticated APIs.
-6. Add conflict-safe cross-device synchronization and an admin-managed module catalog.
-7. Add a real 3D/VR workspace only after selecting the target engine and hardware profile.
+## Limitations – stated plainly
+No language model is connected yet. KI-Zentrale currently saves prompts as local notes; it does not answer them. Metaverse Studio is a design/workspace stub, not a 3D engine. There is no browser-to-terminal privilege, no background AI agent, no encrypted cloud sync, and no signed native installer package yet.
+
+## Mac model strategy
+The tested Mac has Catalina 10.15.8, Intel i7-3615QM, 8 GB RAM, and GT 650M 512 MB. Start CPU-only with a small quantized model after verifying a Catalina-compatible runtime. Do not expect large models or GPU inference.
+
+See [SYSTEM_DESIGN.md](SYSTEM_DESIGN.md), [LOCAL_AI_PLAN.md](LOCAL_AI_PLAN.md), and [DEVICE_SUPPORT.md](DEVICE_SUPPORT.md).
