@@ -6,6 +6,8 @@ from werkzeug.security import check_password_hash
 from werkzeug.middleware.proxy_fix import ProxyFix
 
 app = Flask(__name__)
+from cybershield_waf import CyberShieldWAF
+app.wsgi_app = CyberShieldWAF(app.wsgi_app)
 app.secret_key = os.environ.get("SESSION_SECRET", "")
 app.wsgi_app = ProxyFix(app.wsgi_app, x_proto=1, x_host=1)
 app.config.update(SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SECURE=True,
