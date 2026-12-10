@@ -25,7 +25,7 @@ The names above are an inventory snapshot, not configured live connections.
  
 ## ULTIMA Master Cloud inventory
 - The protected `/cloud` route provides the Render service dashboard after admin credentials are configured.
-- `cloud_inventory.json` is a dated inventory snapshot of 95 services across the three connected Render workspaces.
+- `cloud_inventory.json` is a dated inventory snapshot of 96 services across the three connected Render workspaces.
 - The dashboard excludes Lyca, Rothshild, Parfum, Sneaker, and BullRun Apparel from central integration, preserving the existing project exceptions.
 - Inventory records contain public service/repository URLs and deployment metadata only; no environment variables, credentials, or customer data.
 - Refresh the inventory after future Render service changes. Render auto-deploy is enabled for this service.
