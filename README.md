@@ -29,3 +29,17 @@ The names above are an inventory snapshot, not configured live connections.
 - The dashboard excludes Lyca, Rothshild, Parfum, Sneaker, and BullRun Apparel from central integration, preserving the existing project exceptions.
 - Inventory records contain public service/repository URLs and deployment metadata only; no environment variables, credentials, or customer data.
 - Refresh the inventory after future Render service changes. Render auto-deploy is enabled for this service.
+
+
+## ULTIMA Knowledge Archive (Migration 002)
+
+The additive migration `migrations/002_knowledge_archive.sql` prepares a shared archive for Update Matrix events, ULTIMA/AUREALIS/IONOS reports, forum posts/comments, articles, and four daily story drafts (06:00, 12:00, 18:00, 00:00 Europe/Berlin).
+
+- PostgreSQL remains the source of truth for live content and site registry.
+- GitHub stores code, schema migrations, and curated versioned exports; it is not used as a high-write database.
+- Content starts as `draft` and `private`; publishing requires review.
+- Source adapters use stable source IDs and content hashes to prevent duplicates.
+- The site registry powers the shared directory; new sites should be registered by an authenticated admin workflow after URL/repository/deployment validation.
+- The shared site shell currently lives in `gaussa72-boop/ultima-agent-intelligence/public/` and can be embedded using its hosted script URL. The shell's cookie choice is scoped to the current hostname; consent is not assumed to transfer between domains.
+
+**Deployment blocker:** Workspace One currently has two paid central PostgreSQL instances suspended by the account owner, plus a free membership database expiring 2026-12-13. This migration has not been applied to any live database. Do not use the expiring database for permanent content or silently resume/replace a suspended paid database.
