@@ -43,3 +43,17 @@ The additive migration `migrations/002_knowledge_archive.sql` prepares a shared 
 - The shared site shell currently lives in `gaussa72-boop/ultima-agent-intelligence/public/` and can be embedded using its hosted script URL. The shell's cookie choice is scoped to the current hostname; consent is not assumed to transfer between domains.
 
 **Deployment blocker:** Workspace One currently has two paid central PostgreSQL instances suspended by the account owner, plus a free membership database expiring 2026-12-13. This migration has not been applied to any live database. Do not use the expiring database for permanent content or silently resume/replace a suspended paid database.
+
+
+## ULTIMA Mac Worker – Catalina local-only mode
+
+The selected operating mode is **Mac-only**. The paused Render PostgreSQL databases remain paused and are not resumed or migrated.
+
+A Catalina-compatible local worker is provided in `mac_worker/`:
+- Python 3.9+ with standard library only
+- SQLite database stored under the user's Library/Application Support folder
+- Local dashboard at `http://127.0.0.1:8765`
+- GitHub read-only metadata sync using a token stored in macOS Keychain
+- LaunchAgent installer for per-user startup
+
+The worker indexes only repositories explicitly listed in its local config. It stores repository, branch, commit and safe file-tree metadata; it does not download file contents, secrets, environment variables, customer data, payment data or private messages. See `mac_worker/README.md` before installation.
