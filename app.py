@@ -62,7 +62,11 @@ def login():
 def dashboard():
     body = """<div class="card"><h2>Superadmin · gaussa72</h2><p class="muted">Datenquellen werden erst nach Einrichtung dedizierter Read-only-Zugänge und geprüfter Datenadapter eingebunden.</p>
     <ul><li>PostgreSQL-Instanzen: 4 im Render-Workspace inventarisiert</li><li>Nutzerprofile: noch nicht abgefragt</li><li>Kontostatus / Registrierungen: noch nicht abgefragt</li><li>Statistiken: noch nicht abgefragt</li></ul>
-    <p>Bestehende Datenbanken werden nicht verändert. Keine Passwörter, Tokens oder Zahlungsdaten werden angezeigt.</p><form method="post" action="/logout"><button>Abmelden</button></form></div>"""
+    <p>Bestehende Datenbanken werden nicht verändert. Keine Passwörter, Tokens oder Zahlungsdaten werden angezeigt.</p>
+    <h3>Assistenz & Sicherheit</h3>
+    <p><a href="https://ultima-agent-intelligence.onrender.com/copilot.html" target="_blank" rel="noopener">AUREALIS Copilot öffnen</a> · <a href="https://ultima-agent-intelligence.onrender.com/cybershield.html" target="_blank" rel="noopener">CyberShield Security Center öffnen</a></p>
+    <p class="muted">Gerätefunktionen erfordern einen installierten lokalen Companion; Website-Schutz wird je Service/Edge-Provider separat verifiziert.</p>
+    <form method="post" action="/logout"><button>Abmelden</button></form></div>"""
     return render_template_string(PAGE, body=body)
 
 @app.post("/logout")
