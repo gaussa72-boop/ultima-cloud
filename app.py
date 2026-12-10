@@ -207,5 +207,6 @@ def ingest_content():
     except Exception:
         app.logger.exception("Content archive ingest failed")
         return jsonify(error="Archivierung fehlgeschlagen. Datenbank und Migration prüfen."),503
-\nif __name__ == "__main__":
+
+if __name__ == "__main__":
     app.run(host="0.0.0.0", port=int(os.environ.get("PORT","10000")))
