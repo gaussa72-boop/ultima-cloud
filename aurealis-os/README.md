@@ -46,4 +46,4 @@ See [SYSTEM_DESIGN.md](SYSTEM_DESIGN.md), [LOCAL_AI_PLAN.md](LOCAL_AI_PLAN.md), 
 The interface now includes a cosmic starfield / singularity visual theme, grouped program navigation, desktop-style module tabs, a contextual chat panel, and an ULTIMA Update Matrix planning view. The chat panel currently stores messages locally; it is not connected to a live AI model. The Update Matrix view is a planning shell and does not fetch or install updates yet.
 
 ## Render integrations
-Render inventory currently shows three distinct workspaces and 94 services in total. The service-to-repository mapping and design approval status must be audited before changing individual websites. Brand-specific/excluded storefronts remain isolated.
+Render inventory currently shows three distinct workspaces and 97 services in total. The service-to-repository mapping and design approval status must be audited before changing individual websites. Brand-specific/excluded storefronts remain isolated.
