@@ -114,5 +114,98 @@ def cloud_dashboard():
     )
     return render_template_string(PAGE, body=body)
 
-if __name__ == "__main__":
+
+# --- Authenticated content archive API (requires migration 002 + DATABASE_URL) ---
+import hashlib
+import hmac
+from datetime import datetime
+from flask import jsonify
+
+def _ingest_authorized():
+    expected = os.environ.get("ULTIMA_INGEST_TOKEN", "")
+    supplied = request.headers.get("X-ULTIMA-INGEST-TOKEN", "")
+    return bool(expected and supplied and hmac.compare_digest(expected, supplied))
+
+def _archive_connection():
+    database_url = os.environ.get("DATABASE_URL", "").strip()
+    if not database_url:
+        raise RuntimeError("DATABASE_URL is not configured")
+    import psycopg
+    return psycopg.connect(database_url, connect_timeout=5)
+
+def _sync_site_registry(conn):
+    registry_path = Path(__file__).with_name("sites.json")
+    sites = json.loads(registry_path.read_text(encoding="utf-8"))
+    with conn.cursor() as cur:
+        for site in sites:
+            origin = str(site.get("origin", "")).strip()
+            slug = str(site.get("slug", "")).strip()
+            name = str(site.get("name", "")).strip()
+            if not slug or not name or not origin.startswith("https://"):
+                continue
+            cur.execute(
+                """INSERT INTO site_registry(slug,name,origin,is_active,show_in_directory)
+                   VALUES(%s,%s,%s,%s,%s)
+                   ON CONFLICT(slug) DO UPDATE SET name=EXCLUDED.name,origin=EXCLUDED.origin,
+                   is_active=EXCLUDED.is_active,show_in_directory=EXCLUDED.show_in_directory,
+                   updated_at=now()""",
+                (slug,name,origin,bool(site.get("is_active", True)),True)
+            )
+
+@app.get("/api/sites")
+def public_site_registry():
+    registry_path = Path(__file__).with_name("sites.json")
+    try:
+        sites = json.loads(registry_path.read_text(encoding="utf-8"))
+        return jsonify({"count":len(sites),"sites":sites})
+    except (OSError,ValueError):
+        return jsonify(error="Website-Verzeichnis ist nicht verfügbar."),503
+
+@app.post("/api/content")
+def ingest_content():
+    if not _ingest_authorized():
+        return jsonify(error="Nicht autorisiert."),401
+    data = request.get_json(silent=True) or {}
+    source_system = str(data.get("source_system","")).strip()[:100]
+    source_id = str(data.get("source_id","")).strip()[:255] or None
+    content_type = str(data.get("content_type","other")).strip()
+    title = str(data.get("title","")).strip()
+    body = str(data.get("body","")).strip()
+    site_slug = str(data.get("site_slug","")).strip() or None
+    summary = str(data.get("summary","")).strip() or None
+    language = str(data.get("language","de")).strip()[:12] or "de"
+    tags = data.get("tags",[])
+    if not isinstance(tags,list):
+        return jsonify(error="tags muss eine Liste sein."),400
+    tags = [str(tag)[:80] for tag in tags[:30]]
+    allowed = {"update","report","story","forum_post","comment","article","idea","event","document","other"}
+    if not source_system or not title or not body or content_type not in allowed:
+        return jsonify(error="source_system, title, body und ein gültiger content_type sind erforderlich."),400
+    if len(title)>500 or len(body)>100000:
+        return jsonify(error="Titel oder Inhalt überschreitet das Größenlimit."),413
+    digest = hashlib.sha256((source_system+"\n"+(source_id or "")+"\n"+title+"\n"+body).encode("utf-8")).hexdigest()
+    try:
+        with _archive_connection() as conn:
+            _sync_site_registry(conn)
+            with conn.cursor() as cur:
+                cur.execute(
+                    """INSERT INTO content_items
+                    (source_system,source_id,site_slug,content_type,title,body,summary,language,
+                     status,visibility,author_type,author_id,tags,metadata,content_hash,occurred_at)
+                    VALUES(%s,%s,%s,%s,%s,%s,%s,%s,'draft','private','system',%s,%s,%s,%s,%s)
+                    ON CONFLICT DO NOTHING RETURNING id""",
+                    (source_system,source_id,site_slug,content_type,title,body,summary,language,
+                     str(data.get("author_id",""))[:255] or None,tags,
+                     json.dumps(data.get("metadata",{}) if isinstance(data.get("metadata",{}),dict) else {}),
+                     digest,data.get("occurred_at"))
+                )
+                row=cur.fetchone()
+            conn.commit()
+        return jsonify(ok=True,created=bool(row),id=str(row[0]) if row else None,status="draft",visibility="private"),201 if row else 200
+    except RuntimeError as exc:
+        return jsonify(error=str(exc)),503
+    except Exception:
+        app.logger.exception("Content archive ingest failed")
+        return jsonify(error="Archivierung fehlgeschlagen. Datenbank und Migration prüfen."),503
+\nif __name__ == "__main__":
     app.run(host="0.0.0.0", port=int(os.environ.get("PORT","10000")))
