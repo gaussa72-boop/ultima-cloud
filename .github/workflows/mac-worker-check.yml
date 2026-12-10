@@ -1,0 +1,22 @@
+name: ULTIMA Mac Worker checks
+on:
+  push:
+    paths:
+      - "mac_worker/**"
+      - ".github/workflows/mac-worker-check.yml"
+  pull_request:
+    paths:
+      - "mac_worker/**"
+      - ".github/workflows/mac-worker-check.yml"
+jobs:
+  python-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+      - name: Compile worker
+        run: python -m py_compile mac_worker/worker.py
+      - name: SQLite self-test
+        run: python mac_worker/worker.py --self-test
