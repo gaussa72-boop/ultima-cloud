@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "AUREALIS OS — ULTIMA Intelligence",
+  "short_name": "AUREALIS OS",
+  "description": "Lokale KI- und Arbeitsumgebung für ULTIMA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080d18",
+  "theme_color": "#090d18",
+  "categories": ["productivity", "utilities", "developer"]
+}
