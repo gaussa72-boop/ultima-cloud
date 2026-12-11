@@ -14,4 +14,4 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 - Keine Secrets oder Environment-Werte speichern.
 - Matrix-Webapp nur nach verifiziertem Repository-/Dateipfad-/Berechtigungsabgleich beschreiben.
 
-| 2026-12-11 05:58 | [Morgenbericht](2026/12/11/0558.md) | 06b0ba52805d73f212bdb65bf2795599afd3ed1b | GitHub-/Render-/Railway-Inventar, Login-Fehlerkorrektur, Data-Central-Keys, Offline-Matrix, EXIST/KfW-Programme | Nicht aktualisiert: Schreibweg der /updates/-App nicht verifiziert |
+| 2026-12-11 05:58 | [Morgenbericht](2026/12/11/0558.md) | 4ecb013d0392d3fc4d85d5d259c8c63693e944a7 | GitHub-/Render-/Railway-Inventar, Login-Fehlerkorrektur, Data-Central-Keys, Offline-Matrix, EXIST/KfW-Programme | Nicht aktualisiert: Schreibweg der /updates/-App nicht verifiziert |
