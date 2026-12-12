@@ -13,6 +13,7 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 | 2026-12-12 06:01 | [Morgenbericht](2026/12/12/0601.md) | bb50208f7dbfcc0364a68eabe385071b143b6dad | Aktueller GitHub-/Render-/Railway-Bestand, Data-Central-Keys und DB-Schutz, Membership-Ablauf, Quantum-Shield-Crash, Copilot-Port, Offline-Backlog | Nicht aktualisiert: /updates/-Schreibweg und Live-Zugriff nicht verifiziert |
 | 2026-12-12 12:00 | [Mittagsbericht](2026/12/12/12/1200.md) | 7a602acbc99495d1c8821f56a3f7a2480c8973bf | Render-Serviceinventar, Kernservice-Deployments/Logs, Data-Central-Key-Namen, Shopping-AI-Deployfehler, Portfolio-Backlog und Offline-Matrix | Nicht aktualisiert: /updates/-Schreibweg und Live-Zugriff nicht verifiziert |
 | 2026-12-12 18:00 | [Abend-/Kontrollbericht](2026/12/12/1800.md) | dfea8335ae5d30e8f6e5c9227905b1cf77237639 | Render-/Railway-Inventar, neue Commitprüfung, Quantum-Shield-Crash, Data-Central-Zugriffsblocker, Offline- und Master-Backlog | Nicht aktualisiert: /updates/-Schreibweg und Live-Zugriff nicht verifiziert |
+| 2026-12-12 23:59 | [Nacht-/Kontrollbericht](2026/12/12/2359.md) | 5be12a178804a52e5d4f77c81ea7232c0c1fc2b2 | Render-/Railway-Status, Data-Central-Key-Namen, Quantum-Shield-Crash, Copilot-Port, Offline-Matrix und Master-Backlog | Nicht aktualisiert: /updates/-Schreibweg und Live-Zugriff nicht verifiziert |
 
 ## Regeln
 - Nur neue Berichte ergänzen; vorhandene Einträge nicht überschreiben.
