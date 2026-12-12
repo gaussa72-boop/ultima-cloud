@@ -10,6 +10,7 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 | 2026-12-11 05:58 | [Morgenbericht](2026/12/11/0558.md) | 4ecb013d0392d3fc4d85d5d259c8c63693e944a7 | GitHub-/Render-/Railway-Inventar, Login-Fehlerkorrektur, Data-Central-Keys, Offline-Matrix, EXIST/KfW-Programme | Nicht aktualisiert: Schreibweg der /updates/-App nicht verifiziert |
 | 2026-12-11 12:01 | [Mittagsbericht](2026/12/11/1201.md) | b17fa0d45beafba4ab9685793a04c34b677fb4b3 | Render-/Railway-Status, Data-Central-Keys, Quantum-Shield-Blocker, Portfolio- und Offline-Matrix, Master-Backlog | Nicht aktualisiert: Schreibweg der /updates/-App nicht verifiziert |
 | 2026-12-11 17:58 | [Abend-/Kontrollbericht](2026/12/11/1758.md) | e8cc117688a72a21dda539fd74c9e006fb4e8c82 | Aktuelle Render-/Railway-Prüfung, Data-Central-Gate, Quantum-Shield-Crash, Offline-Matrix und Master-Backlog | Nicht aktualisiert: /updates/-Schreibweg nicht verifiziert |
+| 2026-12-12 06:01 | [Morgenbericht](2026/12/12/0601.md) | a7a6a9fd3eb8d4d40d9f073e40b81b1257424362 | Aktueller GitHub-/Render-/Railway-Bestand, Data-Central-Keys und DB-Schutz, Membership-Ablauf, Quantum-Shield-Crash, Copilot-Port, Offline-Backlog | Nicht aktualisiert: /updates/-Schreibweg und Live-Zugriff nicht verifiziert |
 
 ## Regeln
 - Nur neue Berichte ergänzen; vorhandene Einträge nicht überschreiben.
