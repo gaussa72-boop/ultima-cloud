@@ -22,6 +22,8 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 | 2026-12-14 12:03 | [Mittagsbericht](2026/12/14/1203.md) | 1edee93b33e400fa30ea8acfd8e30c6f9f7341dc | Render-Serviceinventar, Data-Central-Live-Deploy, Unify-API-Deployfehler, Projektportfolio, Offline-Matrix und deduplizierter Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; Route/Schreibweg nicht verifiziert |
 | 2026-12-14 18:03 | [Abend-/Kontrollbericht](2026/12/14/1803.md) | f72be47f3324b62c26c153816f098b67294a6dba | Render-/Railway-Inventar, Commit-Abgleich, Data-Central-/Mac-Worker-Blocker, Offline-Matrix, Automationsstatus und Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; Route/Schreibweg nicht verifiziert |
 
+| 2026-12-14 23:57 | [Nachtbericht](2026/12/14/2357.md) | 902183923481f57708a19040d63b2dc62336ae9d | GitHub-/Render-/Railway-Snapshot, Data-Central-Deploy-/Secret-Gate, Agent-/Shopping-AI-Deploys, Portfolio-Backlog und Offline-Matrix | Nicht aktualisiert: /updates/-Abruf und Schreibpfad nicht verifiziert |
+
 ## Regeln
 - Nur neue Berichte ergänzen; vorhandene Einträge nicht überschreiben.
 - Commit und Deploy getrennt dokumentieren.
