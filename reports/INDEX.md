@@ -19,6 +19,7 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 | 2026-12-13 17:58 | [Abend-/Kontrollbericht](2026/12/13/1758.md) | c2a6629f38068a279315ecd4cc415161177e49a4 | Postgres-Ablaufmonitoring, Data-Central-Gate, Render-/Railway-Serviceportfolio, Quantum-Shield-Blocker, Offline-Matrix und Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; konkreter Schreibweg nicht verifiziert |
 | 2026-12-14 00:01 | [Nacht-/Kontrollbericht](2026/12/14/0001.md) | 0fb298e7486a26ec3b92a45e7caa358e1e5f3a22 | Data-Central-Deploy-/Key-Namen, Membership-Billing-Suspendierung, Unify-Deployfehler, Render-/Railway-Inventar, Offline-Matrix und Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; konkreter Schreibweg nicht verifiziert |
 | 2026-12-14 06:00 | [Morgenbericht](2026/12/14/0600.md) | 74ae4ce096fe8b35682bcd8509370deaa5014f30 | Frischer Render-/Railway-Snapshot, Quantum-Shield-Crash, Data-Central-Key-Namen, Commit-Abgleich, Offline-Matrix und Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; konkreter Schreibweg nicht verifiziert |
+| 2026-12-14 12:03 | [Mittagsbericht](2026/12/14/1203.md) | 1edee93b33e400fa30ea8acfd8e30c6f9f7341dc | Render-Serviceinventar, Data-Central-Live-Deploy, Unify-API-Deployfehler, Projektportfolio, Offline-Matrix und deduplizierter Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; Route/Schreibweg nicht verifiziert |
 
 ## Regeln
 - Nur neue Berichte ergänzen; vorhandene Einträge nicht überschreiben.
