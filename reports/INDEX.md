@@ -18,7 +18,7 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 | 2026-12-13 12:04 | [Mittagsbericht](2026/12/13/1204.md) | 72871fdd03581a83aae507324d4655275d8de3e3 | Render-/Railway-Inventar, Data-Central-Live-Deploy, Copilot-Port-/Worker-Abgleich, Offline-Matrix und Master-Backlog | Nicht aktualisiert: /updates/-URL und Schreibweg nicht verifiziert |
 | 2026-12-13 17:58 | [Abend-/Kontrollbericht](2026/12/13/1758.md) | c2a6629f38068a279315ecd4cc415161177e49a4 | Postgres-Ablaufmonitoring, Data-Central-Gate, Render-/Railway-Serviceportfolio, Quantum-Shield-Blocker, Offline-Matrix und Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; konkreter Schreibweg nicht verifiziert |
 | 2026-12-14 00:01 | [Nacht-/Kontrollbericht](2026/12/14/0001.md) | 0fb298e7486a26ec3b92a45e7caa358e1e5f3a22 | Data-Central-Deploy-/Key-Namen, Membership-Billing-Suspendierung, Unify-Deployfehler, Render-/Railway-Inventar, Offline-Matrix und Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; konkreter Schreibweg nicht verifiziert |
-| 2026-12-14 06:00 | [Morgenbericht](2026/12/14/0600.md) | ef2185249ac7ab03fe180fcf7b30f77e98237874 | Frischer Render-/Railway-Snapshot, Quantum-Shield-Crash, Data-Central-Key-Namen, Commit-Abgleich, Offline-Matrix und Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; konkreter Schreibweg nicht verifiziert |
+| 2026-12-14 06:00 | [Morgenbericht](2026/12/14/0600.md) | 74ae4ce096fe8b35682bcd8509370deaa5014f30 | Frischer Render-/Railway-Snapshot, Quantum-Shield-Crash, Data-Central-Key-Namen, Commit-Abgleich, Offline-Matrix und Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; konkreter Schreibweg nicht verifiziert |
 
 ## Regeln
 - Nur neue Berichte ergänzen; vorhandene Einträge nicht überschreiben.
