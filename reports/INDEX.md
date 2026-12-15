@@ -30,4 +30,4 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 - Keine Secrets oder Environment-Werte speichern.
 - Matrix-Webapp nur nach verifiziertem Repository-/Dateipfad-/Berechtigungsabgleich beschreiben.
 
-| 2026-12-15 12:01 | [Mittagsbericht](2026/12/15/1201.md) | 9f712e95a3a3869c387eeba5e68da635093e520a | Frischer GitHub-/Render-/Railway-Snapshot, Data-Central-Gate-Codefehler, Quantum-Shield-DATABASE_URL-Crash, Aurealis-Omnia-Commits, Offline-Matrix und Master-Backlog | Nicht aktualisiert: /updates/-URL nicht zugänglich; Schreibpfad nicht verifiziert |
+| 2026-12-15 12:01 | [Mittagsbericht](2026/12/15/1201.md) | bec2d96234be4723cc2aa4d8157c96d38e4f51c2 | Frischer GitHub-/Render-/Railway-Snapshot, Data-Central-Gate-Codefehler, Quantum-Shield-DATABASE_URL-Crash, Aurealis-Omnia-Commits, Offline-Matrix und Master-Backlog | Nicht aktualisiert: /updates/-URL nicht zugänglich; Schreibpfad nicht verifiziert |
