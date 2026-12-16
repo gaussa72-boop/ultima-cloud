@@ -17,9 +17,25 @@ PAGE = """<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewp
 <style>body{margin:0;background:#090d18;color:#edf2f7;font:15px system-ui}.wrap{max-width:1000px;margin:6vh auto;padding:24px}.card{background:#121d30;border:1px solid #2a3b55;border-radius:16px;padding:22px;margin:14px 0}h1{color:#e4c477}.muted{color:#9caac0}.tag{color:#65dce0}input,button{padding:12px;border-radius:9px;border:1px solid #52647e;background:#0b1524;color:white}button{background:#e4c477;color:#101827;font-weight:700}</style>
 <div class="wrap"><div class="tag">ULTIMA · PRIVATE CONTROL PLANE</div><h1>Data Central</h1>{{ body|safe }}</div><script src="https://ultima-agent-intelligence.onrender.com/ultima-site-shell.js" defer></script></html>"""
 
-def configured():
+def admin_credentials_configured():
     return bool(os.environ.get("ADMIN_EMAIL") and os.environ.get("ADMIN_PASSWORD_HASH")
                 and len(app.secret_key) >= 32)
+
+def database_ready():
+    database_url = os.environ.get("DATABASE_URL", "").strip()
+    if not database_url:
+        return False
+    try:
+        import psycopg
+        with psycopg.connect(database_url, connect_timeout=3) as conn:
+            with conn.cursor() as cur:
+                cur.execute("SELECT 1")
+                return cur.fetchone() == (1,)
+    except Exception:
+        return False
+
+def configured():
+    return admin_credentials_configured() and database_ready()
 
 def admin_required(fn):
     @wraps(fn)
@@ -33,7 +49,15 @@ def admin_required(fn):
 
 @app.get("/health")
 def health():
-    return {"status":"ok","service":"ultima-data-central","admin_configured":configured()}, 200
+    admin_ready = admin_credentials_configured()
+    db_ready = database_ready()
+    ready = admin_ready and db_ready
+    return {
+        "status": "ok" if ready else "blocked",
+        "service": "ultima-data-central",
+        "admin_configured": admin_ready,
+        "database_ready": db_ready,
+    }, 200 if ready else 503
 
 @app.get("/")
 def index():
