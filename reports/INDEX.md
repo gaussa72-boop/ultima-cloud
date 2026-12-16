@@ -4,6 +4,7 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 
 | Datum / Uhrzeit (MEZ) | Bericht | Commit des Berichts | Schwerpunkt | Matrix-Webapp |
 |---|---|---|---|---|
+| 2026-12-16 06:01 | [Morgenbericht](2026/12/16/0601.md) | cdbd4585b2cafb3d568cc0daec3b96a39a6bd685 | Frisches Render-/Railway-Inventar, Data-Central-Codegate und Key-Namen, Quantum-Shield-Status, Offline-Matrix, AI4SME-Kooperationschance | Nicht aktualisiert: /updates/-Route und Schreibweg nicht verifiziert |
 | 2026-12-16 00:04 | [Nachtbericht](2026/12/16/0004.md) | 0f485b9b2d4741fcf13daad41fba08070e93be20 | Render-/Railway-Inventar, Data-Central-Vier-Variablen-Gate, Quantum-Shield-Runtimefehler, Offline-Matrix und Master-Backlog | Nicht aktualisiert: /updates/-Route und Schreibweg nicht verifiziert |
 | 2026-12-10 11:56 | [Operationsbericht und Master-Backlog](2026/12/10/1156.md) | 605497d7302f293b8a006c36802c1c08c95b1718 | GitHub/Railway/Render-Inventar, mac_only, Copilot-Port, Offline-Matrix, Master-Backlog | Nicht aktualisiert: Schreibweg der /updates/-App nicht verifiziert |
 | 2026-12-10 18:01 | [Abendbericht](2026/12/10/1801.md) | 6fff4ee75a74bdb0bc94e30ccd7f59c55598e23f | Erneute Railway-/Render-/Postgres-Prüfung, Quantum Shield Logdiagnose, Membership-Ablauf, Automationsabgleich | Nicht aktualisiert: Schreibweg der /updates/-App nicht verifiziert |
@@ -24,13 +25,11 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 | 2026-12-14 18:03 | [Abend-/Kontrollbericht](2026/12/14/1803.md) | f72be47f3324b62c26c153816f098b67294a6dba | Render-/Railway-Inventar, Commit-Abgleich, Data-Central-/Mac-Worker-Blocker, Offline-Matrix, Automationsstatus und Master-Backlog | Nicht aktualisiert: URL nicht zugänglich; konkreter Schreibweg nicht verifiziert |
 | 2026-12-14 23:57 | [Nachtbericht](2026/12/14/2357.md) | 902183923481f57708a19040d63b2dc62336ae9d | GitHub-/Render-/Railway-Snapshot, Data-Central-Deploy-/Secret-Gate, Agent-/Shopping-AI-Deploys, Portfolio-Backlog und Offline-Matrix | Nicht aktualisiert: /updates/-Abruf und Schreibpfad nicht verifiziert |
 | 2026-12-15 05:59 | [Morgenbericht](2026/12/15/0559.md) | e99d7c25d13e2cba322667bce30600c67960700d | Aktueller GitHub-/Render-/Railway-Snapshot, Data-Central-Vier-Variablen-Gate, Copilot-Port, Quantum-Shield-Crash, Offline-Matrix und Master-Backlog | Nicht aktualisiert: /updates/-Abruf nicht zugänglich; Schreibpfad nicht verifiziert |
+| 2026-12-15 12:01 | [Mittagsbericht](2026/12/15/1201.md) | bec2d96234be4723cc2aa4d8157c96d38e4f51c2 | Frischer GitHub-/Render-/Railway-Snapshot, Data-Central-Gate-Codefehler, Quantum-Shield-DATABASE_URL-Crash, Aurealis-Omnia-Commits, Offline-Matrix und Master-Backlog | Nicht aktualisiert: /updates/-URL nicht zugänglich; Schreibpfad nicht verifiziert |
+| 2026-12-15 17:58 | [Abendbericht](2026/12/15/1758.md) | bd4570225695d7459e916a7e7c5162c08e18c2fd | Frischer GitHub-/Render-/Railway-Inventarcheck, Data-Central-Vier-Variablen-Gate-Codebefund, Quantum-Shield-Crashstatus, Portfolio-/Offline-Matrix und Förderchancen | Nicht aktualisiert: /updates/-Datenpfad/Schreibweg nicht verifiziert |
 
 ## Regeln
 - Nur neue Berichte ergänzen; vorhandene Einträge nicht überschreiben.
 - Commit und Deploy getrennt dokumentieren.
 - Keine Secrets oder Environment-Werte speichern.
 - Matrix-Webapp nur nach verifiziertem Repository-/Dateipfad-/Berechtigungsabgleich beschreiben.
-
-| 2026-12-15 12:01 | [Mittagsbericht](2026/12/15/1201.md) | bec2d96234be4723cc2aa4d8157c96d38e4f51c2 | Frischer GitHub-/Render-/Railway-Snapshot, Data-Central-Gate-Codefehler, Quantum-Shield-DATABASE_URL-Crash, Aurealis-Omnia-Commits, Offline-Matrix und Master-Backlog | Nicht aktualisiert: /updates/-URL nicht zugänglich; Schreibpfad nicht verifiziert |
-
-| 2026-12-15 17:58 | [Abendbericht](2026/12/15/1758.md) | bd4570225695d7459e916a7e7c5162c08e18c2fd | Frischer GitHub-/Render-/Railway-Inventarcheck, Data-Central-Vier-Variablen-Gate-Codebefund, Quantum-Shield-Crashstatus, Portfolio-/Offline-Matrix und Förderchancen | Nicht aktualisiert: /updates/-Datenpfad/Schreibweg nicht verifiziert |
