@@ -4,6 +4,7 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 
 | Datum / Uhrzeit (MEZ) | Bericht | Commit des Berichts | Schwerpunkt | Matrix-Webapp |
 |---|---|---|---|---|
+| 2026-12-17 12:02 | [Mittagsbericht](2026/12/17/1202.md) | 87a8bceedb1493c524654f2dd1250712e1548868 | GitHub-/Render-Snapshot, Data-Central-Gate, Unify-API-Deployfehler, Agent-Gateway-Health, Offline-Backlog und neue EU-Förderaufrufe | Nicht aktualisiert: /updates/-Route und Schreibweg nicht verifiziert |
 | 2026-12-17 06:02 | [Morgenbericht](2026/12/17/0602.md) | b4b574fb73da7ceb853f757ebbd88923384cb53c | GitHub-/Render-Abgleich, Data-Central-Live-Deploy, Unify-API-Deployfehler, Agent-Gateway-Health, Offline-Backlog und neue EuroHPC-/EU-Digital-Chancen | Nicht aktualisiert: /updates/-Route und Schreibweg nicht verifiziert |
 | 2026-12-17 00:01 | [Nachtbericht](2026/12/17/0001.md) | f40c5f0eb30988caa21e5663b430e9225d3cda46 | Render-/GitHub-Kontrolllauf, Data-Central-Deploystatus, Mac Worker/Copilot-Port, Master-Backlog und Offline-Matrix | Nicht aktualisiert: /updates/-Route nicht zugänglich; Schreibweg nicht verifiziert |
 | 2026-12-16 18:07 | [Abendbericht](2026/12/16/1807.md) | 2c7deb934f9af009113a56b0eeb513fb1a79b222 | Data-Central-DB-Readiness-Gate, Render-/Railway-Inventar, Quantum-Shield-DATABASE_URL-Crash, Unify-API-503, Datenbank-Schutzstatus, Offline-Matrix und AI4SME | Nicht aktualisiert: /updates/-Route nicht zugänglich; Schreibweg nicht verifiziert |
