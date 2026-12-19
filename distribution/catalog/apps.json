@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "catalog": "AUREALIS Apps",
+  "release_policy": "released-only",
+  "apps": [
+    {
+      "id": "aurealis-os",
+      "name": "AUREALIS OS",
+      "status": "planned",
+      "version": null,
+      "description": "Plattformübergreifende AUREALIS-Oberfläche und Assistenzzentrale.",
+      "platforms": [
+        "web",
+        "macos",
+        "windows",
+        "linux",
+        "ios",
+        "android"
+      ],
+      "architectures": [
+        "x64",
+        "arm64"
+      ],
+      "downloads": [],
+      "requirements": [],
+      "install_method": "platform-specific-reviewed-installer"
+    },
+    {
+      "id": "ultima-console",
+      "name": "ULTIMA Console",
+      "status": "planned",
+      "version": null,
+      "description": "Zentrale Verwaltung für verbundene Gauß-Systeme.",
+      "platforms": [
+        "web",
+        "macos",
+        "windows",
+        "linux",
+        "ios",
+        "android"
+      ],
+      "architectures": [
+        "x64",
+        "arm64"
+      ],
+      "downloads": [],
+      "requirements": [],
+      "install_method": "web-or-platform-specific-reviewed-installer"
+    }
+  ]
+}

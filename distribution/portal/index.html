@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AUREALIS OS und ULTIMA – zentrale Downloads für Apps und Plugins.">
+<title>AUREALIS Downloads | Gauß Innovation</title>
+<style>
+:root{color-scheme:dark;font-family:Inter,system-ui,sans-serif;background:#070b12;color:#eaf1ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#19334b 0,transparent 55%),#070b12}
+main{max-width:1080px;margin:auto;padding:48px 22px}.eyebrow{letter-spacing:.18em;color:#75d7c5;font-size:.75rem}
+h1{font-size:clamp(2.4rem,7vw,5rem);line-height:1;margin:.5rem 0}p{color:#aab8ca;line-height:1.6}
+nav{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}button,.tab{border:1px solid #29415b;background:#101b2a;color:#eaf1ff;border-radius:12px;padding:12px 16px;cursor:pointer}
+button[aria-pressed=true]{border-color:#75d7c5;background:#142b34}
+.panel{border:1px solid #20354b;background:#0d1622;border-radius:18px;padding:22px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.item{border:1px solid #20354b;border-radius:14px;padding:18px;background:#0a121d}
+.item h3{margin-top:0}.status{font-size:.8rem;color:#f0c77b}
+a{color:#8ee5d6}.muted{font-size:.9rem;color:#8192a8}
+</style></head>
+<body><main>
+<div class="eyebrow">GAUSS INNOVATION · SOFTWARE DISTRIBUTION</div>
+<h1>AUREALIS<br>DOWNLOAD CENTER</h1>
+<p>Apps und Plugins für deine Systeme – zentral, versioniert und mit geprüften Installationspaketen.</p>
+<section class="panel"><h2>Dein erkanntes System</h2><p id="os">Betriebssystem wird erkannt …</p><p id="arch" class="muted"></p><p class="muted">Die Erkennung schlägt nur ein passendes Paket vor. Vor jedem Download bestätigst du das Zielsystem selbst.</p></section>
+<nav><button id="apps" aria-pressed="true">Apps</button><button id="plugins" aria-pressed="false">Plugins</button></nav>
+<section id="catalog" class="grid" aria-live="polite"></section>
+<section class="panel"><h2>Installationsprinzip</h2><p>Nur veröffentlichte Releases mit HTTPS-Datei, SHA-256-Prüfsumme und dokumentierten Systemanforderungen werden als Download freigeschaltet. Bis solche Pakete hinterlegt und geprüft sind, zeigt das Portal den Status „Noch kein Release“ statt eines irreführenden Download-Buttons.</p></section>
+<footer class="muted">AUREALIS OS – by Gauß Innovation · Datenschutz · Sicherheit · Versionshinweise</footer>
+</main>
+<script>
+const ua=navigator.userAgent.toLowerCase();
+const os=ua.includes("windows")?"Windows":ua.includes("mac")?"macOS":ua.includes("android")?"Android":ua.includes("iphone")||ua.includes("ipad")?"iOS":ua.includes("linux")?"Linux":"Nicht eindeutig erkannt";
+document.getElementById("os").textContent=os;
+document.getElementById("arch").textContent="Browser-Plattform: "+(navigator.platform||"unbekannt")+" · Architektur kann vom Browser verborgen werden.";
+const data={
+apps:[["AUREALIS OS","Plattformübergreifende AUREALIS-Oberfläche."],["ULTIMA Console","Zentrale Systemverwaltung."]],
+plugins:[["AUREALIS Copilot","Assistenz und freigegebene Workflows."],["ULTIMA Project Matrix","Projektstatus und Updates."],["QuantumShield Security","Sicherheits- und Berechtigungsprüfung."]]
+};
+function render(kind){document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",String(b.id===kind)));const root=document.getElementById("catalog");root.replaceChildren();for(const [name,desc] of data[kind]){const card=document.createElement("article");card.className="item";const h=document.createElement("h3");h.textContent=name;const p=document.createElement("p");p.textContent=desc;const s=document.createElement("div");s.className="status";s.textContent="Noch kein geprüftes Release";card.append(h,p,s);root.append(card)}}
+document.getElementById("apps").addEventListener("click",()=>render("apps"));document.getElementById("plugins").addEventListener("click",()=>render("plugins"));render("apps");
+</script></body></html>
