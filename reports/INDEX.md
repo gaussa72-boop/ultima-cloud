@@ -40,3 +40,5 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 - Matrix-Webapp nur nach verifiziertem Repository-/Dateipfad-/Berechtigungsabgleich beschreiben.
 
 | 2026-12-21 11:58 | [Kontrollbericht](2026/12/21/1158.md) | d470637f7f092249ed330a15a2e0622dbbc7784c | Render-/GitHub-Abgleich, Data-Central-Key-Namen, Agent Intelligence, Shopping AI, Offline-Backlog und Railway-Zugriffsblocker | Nicht aktualisiert: /updates/-Abruf und Schreibweg nicht verifiziert |
+
+| 2026-12-21 18:01 | [Abend-Kontrollbericht](2026/12/21/1801.md) | 83d32b292c335811ddbf5a502aa42dbcd05668f1 | Render-/GitHub-Inventar, Data-Central-Gate, Agent Gateway, Offline-Backlog und Portfolio-Status | Nicht aktualisiert: /updates/-Abruf und Schreibweg nicht verifiziert |
