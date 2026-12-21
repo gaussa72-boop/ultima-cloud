@@ -38,3 +38,5 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 - Commit und Deploy getrennt dokumentieren.
 - Keine Secrets oder Environment-Werte speichern.
 - Matrix-Webapp nur nach verifiziertem Repository-/Dateipfad-/Berechtigungsabgleich beschreiben.
+
+| 2026-12-21 11:58 | [Kontrollbericht](2026/12/21/1158.md) | d470637f7f092249ed330a15a2e0622dbbc7784c | Render-/GitHub-Abgleich, Data-Central-Key-Namen, Agent Intelligence, Shopping AI, Offline-Backlog und Railway-Zugriffsblocker | Nicht aktualisiert: /updates/-Abruf und Schreibweg nicht verifiziert |
