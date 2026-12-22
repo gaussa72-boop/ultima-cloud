@@ -15,3 +15,5 @@ Earlier 17 December midday report commits found in Git history: `87a8bceedb1493c
 This index records reports and commits; it does not imply merge, successful deployment, or live functional verification.
 
 | 2026-12-20 17:58 | [Evening operations report](2026-12-20-1758.md) | `7f9906fc4526f99d59e25ce3df824a1e9eefe02c` | Current Render service checks, GitHub commits, Data Central gate, agent stack, offline matrix, backlog and funding leads | Report commit saved; live function check of matrix not completed |
+
+| 2026-12-22 06:04 | [Morning control report](2026-12-22-0604.md) | `05e03e8cfb02a2631121d851f9dc69909f01a338` | Render/ Railway read-only audit, ULTIMA core, Data Central gate, Copilot/Worker ports, portfolio, backlog and offline matrix | Report committed; Data Central prior deploy live; no new application health verification |
