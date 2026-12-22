@@ -17,3 +17,5 @@ This index records reports and commits; it does not imply merge, successful depl
 | 2026-12-20 17:58 | [Evening operations report](2026-12-20-1758.md) | `7f9906fc4526f99d59e25ce3df824a1e9eefe02c` | Current Render service checks, GitHub commits, Data Central gate, agent stack, offline matrix, backlog and funding leads | Report commit saved; live function check of matrix not completed |
 
 | 2026-12-22 06:04 | [Morning control report](2026-12-22-0604.md) | `05e03e8cfb02a2631121d851f9dc69909f01a338` | Render/ Railway read-only audit, ULTIMA core, Data Central gate, Copilot/Worker ports, portfolio, backlog and offline matrix | Report committed; Data Central prior deploy live; no new application health verification |
+
+| 2026-12-22 12:03 | [Midday control report](2026-12-22-1203.md) | dc6b6cff07a4d1a85098b1c11f5d2b14c7499c8f | Current Render 61-service catalog, five ULTIMA/AUREALIS service configs and deploys, Data Central key-name audit, Copilot/Worker, backlog, offline matrix and public grant research | Report commit saved; deployment and application health must be verified separately |
