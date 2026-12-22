@@ -18,4 +18,6 @@ This index records reports and commits; it does not imply merge, successful depl
 
 | 2026-12-22 06:04 | [Morning control report](2026-12-22-0604.md) | `05e03e8cfb02a2631121d851f9dc69909f01a338` | Render/ Railway read-only audit, ULTIMA core, Data Central gate, Copilot/Worker ports, portfolio, backlog and offline matrix | Report committed; Data Central prior deploy live; no new application health verification |
 
-| 2026-12-22 12:03 | [Midday control report](2026-12-22-1203.md) | dc6b6cff07a4d1a85098b1c11f5d2b14c7499c8f | Current Render 61-service catalog, five ULTIMA/AUREALIS service configs and deploys, Data Central key-name audit, Copilot/Worker, backlog, offline matrix and public grant research | Report commit saved; deployment and application health must be verified separately |
+| 2026-12-22 12:03 | [Midday control report](2026-12-22-1203.md) | `dc6b6cff07a4d1a85098b1c11f5d2b14c7499c8f` | Current Render 61-service catalog, five ULTIMA/AUREALIS service configs and deploys, Data Central key-name audit, Copilot/Worker, backlog, offline matrix and public grant research | Report commit saved; deployment and application health must be verified separately |
+
+| 2026-12-22 17:58 | [Evening control report](2026-12-22-1758.md) | `229ace41ee1657985ee124bb7e986246296b739f` | Render/GitHub recheck, ULTIMA core, Data Central key names, Agent Gateway, AUREALIS Shopping AI, service catalog, public API/funding research, backlog and offline-first matrix | Report committed; report/index deployment and app health must be verified separately |
