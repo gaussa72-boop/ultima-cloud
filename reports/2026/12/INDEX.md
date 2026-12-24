@@ -37,3 +37,6 @@ This index records reports and commits; it does not imply merge, successful depl
 
 
 | 2026-12-24 12:03 | [Midday control report](2026-12-24-1203.md) | `f4d46dfc8999eba0093cc61fed045f717a01ba4a` (report); index commit recorded separately | Render Workspace One 61-service catalog; eight service/deploy checks; Unify update_failed; public URL access failures; GitHub delta; Data Central safeguards; backlog and offline-first matrix | Report committed; Data Central current deploy commit observed live; application health and matrix UI not live-verified |
+
+
+| 2026-12-24 18:04 | [Evening control report](2026-12-24-1804.md) | `1602158a750ae30d92c25648ec526ce7261c6fe8` (report); index commit recorded separately | Render Workspace One 61-service catalog; Unify port-binding diagnosis from historical logs and app.py; Data Central env-key names and suspended Postgres inventory; Agent/Gateway/Shopping/Omnia deploy checks; GitHub delta; backlog and offline-first matrix; Render Workflows update | Report commit saved; Data Central deployment for report-only commit not yet checked; application health not live-verified |
