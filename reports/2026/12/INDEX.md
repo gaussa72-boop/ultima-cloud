@@ -40,3 +40,5 @@ This index records reports and commits; it does not imply merge, successful depl
 
 
 | 2026-12-24 18:04 | [Evening control report](2026-12-24-1804.md) | `1602158a750ae30d92c25648ec526ce7261c6fe8` (report); index commit recorded separately | Render Workspace One 61-service catalog; Unify port-binding diagnosis from historical logs and app.py; Data Central env-key names and suspended Postgres inventory; Agent/Gateway/Shopping/Omnia deploy checks; GitHub delta; backlog and offline-first matrix; Render Workflows update | Report commit saved; Data Central deployment for report-only commit not yet checked; application health not live-verified |
+
+| 2026-12-24 18:05 | [Evening report – multi-workspace addendum](2026-12-24-1804.md#addendum--weitere-verbundene-render-workspaces-1805-cet) | `7647f7695b8481441e83af4aacd6d652a2ce5b35` (report addendum); index commit recorded separately | Confirmed three connected Render workspaces / 96 services; individual Render evidence for Phenex Parfum, Lyca, Sneaker and ULTIMA Merge; explicit no-change shop safeguard | Report addendum committed; Data Central auto-deploy status for addendum/index commits pending |
