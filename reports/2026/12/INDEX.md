@@ -30,3 +30,5 @@
 This index records reports and commits; it does not imply merge, successful deployment, or live functional verification.
 
 | 2026-12-26 05:57 | [Morning control report](2026-12-26-0557.md) | `5384c7362498e3dd088bf072a58ea8357e88b88f` | Three Render workspaces / 95 service entries; seven core service/deploy checks; Unify update_failed; Data Central latest report-index deploy live; GitHub delta, public Render status, backlog and offline-first safeguards | Data Central `6e838eb` live; application health/auth/DB not live-verified |
+
+| 2026-12-26 11:58 | [Midday control report](2026-12-26-1158.md) | `c8763cee7f2d06e454fcaaf36c9f00f6a6d6cede` (report); index commit follows | Three connected Render workspaces / 95 service entries; six core service configurations and deploy lists; Unify update_failed with Telegram network error in app logs; Data Central latest index deploy live; GitHub delta across five repos; public Render status and backlog/offline-first review | Data Central index deploy `c1b8551` confirmed live; app functions not live-verified |
