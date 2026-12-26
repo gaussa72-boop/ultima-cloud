@@ -28,3 +28,5 @@
 | 2026-12-25 17:57 | [Evening control report](2026-12-25-1757.md) | `7487faac56b9868d14d6196f10227ce904f33633` (report); index commit follows | Three Render workspaces / 95 current service entries; seven detailed service configurations; Data Central index deploy live; Unify update_failed with historical /health 200; Data Central key names; GitHub delta, automation state, backlog and offline matrix | Data Central index commit `f8a8e24` live; app functions not live-verified |
 
 This index records reports and commits; it does not imply merge, successful deployment, or live functional verification.
+
+| 2026-12-26 05:57 | [Morning control report](2026-12-26-0557.md) | `5384c7362498e3dd088bf072a58ea8357e88b88f` | Three Render workspaces / 95 service entries; seven core service/deploy checks; Unify update_failed; Data Central latest report-index deploy live; GitHub delta, public Render status, backlog and offline-first safeguards | Data Central `6e838eb` live; application health/auth/DB not live-verified |
