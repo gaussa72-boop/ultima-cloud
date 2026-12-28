@@ -53,3 +53,5 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 | 2026-12-28 12:05 | [Midday report](2026/12/2026-12-28-1205.md) | `c48a2b9723921a411a0e83db3421ff885185ce07` | Render/GitHub midday audit, Data Central gate, Unify failure, Agent/AUREALIS deploys, DB safeguards, Update Matrix blocker, offline backlog | Report committed; Data Central documentation deploy must be verified separately; Matrix app not updated |
 
 - 2026-12-28 18:02 CET — [ULTIMA evening control report](2026/12/2026-12-28-1802.md), report commit `3cfad0b8123894bd414d299d42e97900a69a6c8c`; current Render/GitHub audit, Data Central gate, Unify failed deploy, Agent/AUREALIS deployment evidence, 65-service inventory, funding update, offline-first backlog. Matrix UI not updated; application functions not live-verified.
+
+- 2026-12-28 18:03 CET — [Evening report deployment-status correction](2026/12/2026-12-28-1802.md), correction commit `c9dd0577df117dfc3c03c65dd3d1e6a81f127f3c`; records that report/index commits trigger Data Central deploys, still in progress/queued at final check.
