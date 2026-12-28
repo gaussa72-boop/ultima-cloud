@@ -46,3 +46,5 @@ This index records reports and commits; it does not imply merge, successful depl
 | 2026-12-28 06:00 | [Morning control report](2026-12-28-0600.md) | `e588a94fe9e3fb18edb3f6c9762db5629ad20e59` (report); monthly/global index commits recorded separately | Current Render Workspace One service catalog; core ULTIMA/Agent/AUREALIS deployments; Data Central env key names and suspended central DB; Unify /health log evidence and update_failed deploy; GitHub delta across five repos; offline-first and backlog review | Data Central report commit may auto-deploy; verify separately; app auth/DB/health not live-verified |
 
 | 2026-12-28 06:01 | Report correction | `e588a94fe9e3fb18edb3f6c9762db5629ad20e59` | Corrected GitHub owner label in morning report | Documentation-only update; deploy status pending |
+
+| 2026-12-28 06:02 | Report correction | `c648d595dad1084acf72affcde814ebf77a84942` | Removed an unverified Rothshild URL; retained service-name-only evidence | Documentation-only; latest deploy status pending |
