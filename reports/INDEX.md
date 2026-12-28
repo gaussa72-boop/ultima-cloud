@@ -44,4 +44,6 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 | 2026-12-21 18:01 | [Abend-Kontrollbericht](2026/12/21/1801.md) | 83d32b292c335811ddbf5a502aa42dbcd05668f1 | Render-/GitHub-Inventar, Data-Central-Gate, Agent Gateway, Offline-Backlog und Portfolio-Status | Nicht aktualisiert: /updates/-Abruf und Schreibweg nicht verifiziert |
 | 2026-12-21 23:58 | [Nacht-Kontrollbericht](2026/12/21/2358.md) | b2d721acc7785c3edc245f35e91e22c9964c5a23 | Render-/Railway-/GitHub-Abgleich, Data-Central-Key-Gate, Quantum-Shield-Crash, Offline-Matrix und Förder-/Open-AI-Chancen | Nicht aktualisiert: /updates/-Schreibweg und Live-UI nicht verifiziert |
 
-- 2026-12-28 06:00 CET — [ULTIMA morning control report](2026/12/2026-12-28-0600.md), report commit `e7cd5218b0a780d529b10295b9892600b3fb14f5`; current Render/GitHub audit, Data Central gate, Unify failure, Agent/Gateway deployment and offline-first backlog. Monthly index commit `f8868f9e1e5efe9778af2d163cc53a999f3c6279`; no application-code change.
+- 2026-12-28 06:00 CET — [ULTIMA morning control report](2026/12/2026-12-28-0600.md), report commit `e588a94fe9e3fb18edb3f6c9762db5629ad20e59`; current Render/GitHub audit, Data Central gate, Unify failure, Agent/Gateway deployment and offline-first backlog. Monthly index commit `f8868f9e1e5efe9778af2d163cc53a999f3c6279`; no application-code change.
+
+- 2026-12-28 06:01 CET — Report metadata correction commit `e588a94fe9e3fb18edb3f6c9762db5629ad20e59`; monthly index update `e00c98533b25da8910e4a4b4e0f85715b38d674a`.
