@@ -47,3 +47,5 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 - 2026-12-28 06:00 CET — [ULTIMA morning control report](2026/12/2026-12-28-0600.md), report commit `e588a94fe9e3fb18edb3f6c9762db5629ad20e59`; current Render/GitHub audit, Data Central gate, Unify failure, Agent/Gateway deployment and offline-first backlog. Monthly index commit `f8868f9e1e5efe9778af2d163cc53a999f3c6279`; no application-code change.
 
 - 2026-12-28 06:01 CET — Report metadata correction commit `e588a94fe9e3fb18edb3f6c9762db5629ad20e59`; monthly index update `e00c98533b25da8910e4a4b4e0f85715b38d674a`.
+
+- 2026-12-28 06:02 CET — [Morning report correction](2026/12/2026-12-28-0600.md): removed an unverified Rothshild URL; report commit `c648d595dad1084acf72affcde814ebf77a84942`; monthly index commit `c1b8800241aab62f114d288a2950b93636f26904`.
