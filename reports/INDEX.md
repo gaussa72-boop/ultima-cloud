@@ -50,4 +50,4 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 
 - 2026-12-28 06:02 CET — [Morning report correction](2026/12/2026-12-28-0600.md): removed an unverified Rothshild URL; report commit `c648d595dad1084acf72affcde814ebf77a84942`; monthly index commit `c1b8800241aab62f114d288a2950b93636f26904`.
 
-| 2026-12-28 12:05 | [Midday report](2026/12/2026-12-28-1205.md) | `b27bc77bdfa7fa52927a46d967b839682d0d8be2` | Render/GitHub midday audit, Data Central gate, Unify failure, Agent/AUREALIS deploys, DB safeguards, Update Matrix blocker, offline backlog | Report committed; Data Central documentation deploy must be verified separately; Matrix app not updated |
+| 2026-12-28 12:05 | [Midday report](2026/12/2026-12-28-1205.md) | `c48a2b9723921a411a0e83db3421ff885185ce07` | Render/GitHub midday audit, Data Central gate, Unify failure, Agent/AUREALIS deploys, DB safeguards, Update Matrix blocker, offline backlog | Report committed; Data Central documentation deploy must be verified separately; Matrix app not updated |
