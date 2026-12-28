@@ -55,3 +55,5 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 - 2026-12-28 18:02 CET — [ULTIMA evening control report](2026/12/2026-12-28-1802.md), report commit `3cfad0b8123894bd414d299d42e97900a69a6c8c`; current Render/GitHub audit, Data Central gate, Unify failed deploy, Agent/AUREALIS deployment evidence, 65-service inventory, funding update, offline-first backlog. Matrix UI not updated; application functions not live-verified.
 
 - 2026-12-28 18:03 CET — [Evening report deployment-status correction](2026/12/2026-12-28-1802.md), correction commit `c9dd0577df117dfc3c03c65dd3d1e6a81f127f3c`; records that report/index commits trigger Data Central deploys, still in progress/queued at final check.
+
+- 2026-12-28 18:04 CET — [Evening report — Membership API database DNS blocker addendum](2026/12/2026-12-28-1802.md), addendum commit `22988292f4c0139edfbeb0aba13c7622bce0e72c`; new Render log evidence confirms `ultima-membership-api` cannot resolve its configured PostgreSQL hostname. Suspected stale/cross-workspace DB endpoint; no values exposed and no DB change made.
