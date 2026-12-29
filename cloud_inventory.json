@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10",
-  "total": 96,
+  "generatedAt": "2026-12-29",
+  "total": 97,
   "services": [
     {
       "name": "mission-archiv",
@@ -1155,6 +1155,19 @@
       "centralIntegration": false,
       "centralDirectory": true,
       "integrationStatus": "registered_only_pending_identity_database_and_audit"
+    },
+    {
+      "name": "AUREALIS-AI-Mobile",
+      "type": "web_service",
+      "repository": "https://github.com/gaussa72-boop/AUREALIS-AI-Mobile",
+      "url": "https://aurealis-ai-mobile.onrender.com",
+      "workspace": "Workspace One",
+      "plan": "starter",
+      "status": "not_suspended",
+      "autoDeploy": "yes",
+      "branch": "main",
+      "centralIntegration": true,
+      "integrationStatus": "registered_pending_live_feature_validation"
     }
   ]
 }
