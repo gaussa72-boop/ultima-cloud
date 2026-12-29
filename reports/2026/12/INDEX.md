@@ -59,3 +59,6 @@ This index records reports and commits; it does not imply merge, successful depl
 
 
 | 2026-12-29 05:58 | [Morning control report](2026-12-29-0558.md) | `2ff294d3b874e6c2763b3f078a2b67fb37c6731c` (source-review addendum `1f5c568f88285551d9a58c1138107963f63a4540`) | 65-service Render Workspace One audit; new AUREALIS AI Mobile service/commits; Data Central and Agent directory deployments; fresh Membership API DNS failures; Unify failed deploy; backlog and offline matrix | Report committed; Data Central auto-deploy must be checked separately; no app function test |
+
+
+| 2026-12-29 05:59 | [Service-register addendum](2026-12-29-0558.md#appendix-a--vollständiges-render-workspace-one-service-register-66-einträge) | `0188c22` / `41fadb6` | Vollständiges 66-Service-Inventar mit URL, Repo, Branch, Typ und Service-ID; Korrektur der Inventarzahl | Dokumentationsdeploys queued/building; Funktionsprüfung nicht erfolgt |
