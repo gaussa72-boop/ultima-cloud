@@ -57,3 +57,6 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 - 2026-12-28 18:03 CET — [Evening report deployment-status correction](2026/12/2026-12-28-1802.md), correction commit `c9dd0577df117dfc3c03c65dd3d1e6a81f127f3c`; records that report/index commits trigger Data Central deploys, still in progress/queued at final check.
 
 - 2026-12-28 18:04 CET — [Evening report — Membership API database DNS blocker addendum](2026/12/2026-12-28-1802.md), addendum commit `22988292f4c0139edfbeb0aba13c7622bce0e72c`; new Render log evidence confirms `ultima-membership-api` cannot resolve its configured PostgreSQL hostname. Suspected stale/cross-workspace DB endpoint; no values exposed and no DB change made.
+
+
+- 2026-12-29 05:58 CET — [ULTIMA morning control report](2026/12/2026-12-29-0558.md), report commit `2ff294d3b874e6c2763b3f078a2b67fb37c6731c`; new AUREALIS AI Mobile service and directory commits, current Render deploys, fresh Membership API DNS failures, Unify failure, portfolio/backlog/offline-first review. Matrix webapp not updated; Data Central report deployment pending verification.
