@@ -397,5 +397,12 @@
     "origin": "https://ultima-sun-singularity.onrender.com",
     "is_active": true,
     "membership_enabled": true
+  },
+  {
+    "slug": "aurealis-ai-mobile",
+    "name": "AUREALIS AI Mobile · JARVIS Master Assistant",
+    "origin": "https://aurealis-ai-mobile.onrender.com",
+    "is_active": true,
+    "membership_enabled": true
   }
 ]
