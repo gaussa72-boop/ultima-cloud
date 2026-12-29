@@ -69,3 +69,6 @@ This index records reports and commits; it does not imply merge, successful depl
 | 2026-12-29 11:56 | [Midday control report](2026-12-29-1156.md) | `da3b4e06c5d16d05cf80a289ac7ff6dbbf432f8f` | Render 66-service snapshot; Railway production status; Data Central key-name audit; current Membership API logs; Unify request evidence; 19-role simulated review; offline-first and backlog | Report committed; app deployments not triggered by app-code changes; Matrix webapp not updated |
 
 | 2026-12-29 11:59 | [Render multi-workspace addendum](2026-12-29-1159-render-workspaces-addendum.md) | `11ee696f07a51f1f880191d419aff67e806a9877` | Three connected Render workspaces, 101 service entries, exact Parfum/Lyca/Sneaker service configs; no shop changes | Documentation only; auto-deploy side effects must be checked separately |
+
+
+| 2026-12-30 00:04 | [Nacht-Kontrollbericht](2026-12-30-0004.md) | `8acfa841216d88b36e531d71e453383025580317` | Render-/Railway-Inventar, Data Central, Agent Intelligence, Shopping AI, Unify, AUREALIS Mobile/Banking AI, Commitdelta, Offline-Matrix und Master-Backlog | Neue Dokumentationsdeploys nach Indexcommit separat zu prüfen; Matrix-Webapp nicht aktualisiert |
