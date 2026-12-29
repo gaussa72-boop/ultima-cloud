@@ -60,3 +60,5 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 
 
 - 2026-12-29 05:58 CET — [ULTIMA morning control report](2026/12/2026-12-29-0558.md), report commit `2ff294d3b874e6c2763b3f078a2b67fb37c6731c`; new AUREALIS AI Mobile service and directory commits, current Render deploys, fresh Membership API DNS failures, Unify failure, portfolio/backlog/offline-first review. Matrix webapp not updated; Data Central report deployment pending verification.
+
+- 2026-12-29 05:59 CET — [AUREALIS AI Mobile source-review addendum](2026/12/2026-12-29-0558.md#addendum--source-level-review-aurealis-ai-mobile-2026-12-29-0558-cet), commit `1f5c568f88285551d9a58c1138107963f63a4540`; documents in-memory persistence limits, `/healthz` route vs empty Render health-check setting, Oregon vs README Frankfurt mismatch, `ADMIN_TOKEN`/`OPENAI_API_KEY` requirements, and explicit allowlisted command approval. Source review only; no code or environment changes.
