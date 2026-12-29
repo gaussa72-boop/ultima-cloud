@@ -62,3 +62,6 @@ This index records reports and commits; it does not imply merge, successful depl
 
 
 | 2026-12-29 05:59 | [Service-register addendum](2026-12-29-0558.md#appendix-a--vollständiges-render-workspace-one-service-register-66-einträge) | `0188c22` / `41fadb6` | Vollständiges 66-Service-Inventar mit URL, Repo, Branch, Typ und Service-ID; Korrektur der Inventarzahl | Dokumentationsdeploys queued/building; Funktionsprüfung nicht erfolgt |
+
+
+| 2026-12-29 05:59 | [Railway audit addendum](2026-12-29-0558.md#addendum--railway-connected-account-audit-2026-12-29-0559-cet) | `7dd04c1` | Railway 50-service production inventory, live Railway ultima-cloud service, offline Quantum Shield service, Parfum absence in accessible Railway projects | Data Central documentation deploy must be checked separately; no Railway changes |
