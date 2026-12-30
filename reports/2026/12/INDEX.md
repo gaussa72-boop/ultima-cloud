@@ -72,3 +72,5 @@ This index records reports and commits; it does not imply merge, successful depl
 
 
 | 2026-12-30 00:04 | [Nacht-Kontrollbericht](2026-12-30-0004.md) | `8acfa841216d88b36e531d71e453383025580317` | Render-/Railway-Inventar, Data Central, Agent Intelligence, Shopping AI, Unify, AUREALIS Mobile/Banking AI, Commitdelta, Offline-Matrix und Master-Backlog | Neue Dokumentationsdeploys nach Indexcommit separat zu prüfen; Matrix-Webapp nicht aktualisiert |
+
+| 2026-12-30 06:00 | [Morgen-Kontrollbericht](2026-12-30-0600.md) | `9718180d0faca88f9916f1ae96a8bd3a972c27fb` | Aktueller GitHub-Commitabgleich; Render-66-Serviceinventar; Data Central Deploy `f37d8c7` live; Unify `update_failed`; Railway-Produktionsinventar und Deploys; AUREALIS-/Agent-Commits; Offline-Matrix und Backlog | /updates/ nicht aktualisiert: URL über Web-Reader nicht zugänglich, Schreibpfad nicht verifiziert; App-Funktionen nicht live getestet |
