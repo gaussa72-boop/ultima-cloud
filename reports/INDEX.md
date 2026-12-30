@@ -73,3 +73,5 @@ Fortlaufende, deduplizierte Registerliste der datierten Operationsberichte im Re
 
 
 - 2026-12-30 00:04 CET — [ULTIMA night control report](2026/12/2026-12-30-0004.md), report commit `8acfa841216d88b36e531d71e453383025580317`; Render 66-service snapshot, Railway project/services, Data Central latest docs deploy, Agent Intelligence, Shopping AI, Unify, AUREALIS Mobile and Banking AI deployment checks, current GitHub commit delta, EXIST public funding research, backlog and offline-first matrix. No application code or protected shop changed; Matrix webapp not updated; function tests remain incomplete.
+
+- 2026-12-30 06:00 CET — [ULTIMA morning control report](2026/12/2026-12-30-0600.md), report commit `9718180d0faca88f9916f1ae96a8bd3a972c27fb`; current GitHub commit delta, Render Workspace One 66-service inventory, Data Central documentation deploy `f37d8c7` live, Unify `update_failed`, Railway production inventory/deploys, Agent/AUREALIS commits, backlog and offline-first safeguards. Matrix webapp not updated; public URL access and write path not verified; no app function test.
