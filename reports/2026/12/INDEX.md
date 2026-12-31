@@ -81,3 +81,5 @@ This index records reports and commits; it does not imply merge, successful depl
 
 
 | 2026-12-31 11:58 | [Midday control report](2026-12-31-1158.md) | `f53474343faeec449e0c595278edad9679535a08` (report); index commit follows | Current Render 66-service catalog; billing suspension across selected services; Railway production inventory; Data Central key-name audit; Unify update_failed; AUREALIS Mobile 19 profiles; commit delta; offline matrix, master backlog, automation and simulated 19-role review | Render services suspended by billing; no app function LIVE VERIFIZIERT; /updates/ not modified |
+
+| 2026-12-31 18:00 | [Evening control report](2026-12-31-1800.md) | `303c5f9a692e0368e9f918976faea2f3081ee099` (report); index commit follows | Render billing suspension and current 66-service catalog; Railway project inventory; AUREALIS Mobile voice/STT source-vs-deploy drift; Data Central gates; backlog, offline-first and automation review | Render core services suspended; no app function LIVE VERIFIZIERT; /updates/ not modified |
